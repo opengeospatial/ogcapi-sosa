@@ -374,7 +374,7 @@ ex:SHW a sosa:Platform , sosa:FeatureOfInterest;
   rdfs:label "Station Hohe Warte"@en ;
   geo:hasGeometry [ 
     a geo:Point ;
-    geo:asWKT "POINT (16.355804145468635 48.248491274780754)"^^geo:WktLiteral ;
+    geo:asWKT "POINT (16.355804145468635 48.248491274780754)"^^geo:wktLiteral ;
   ] ;
   sosa:hosts ex:T99 ;
 .
@@ -836,7 +836,7 @@ ex:Air_4575_485 a sosa:Sample ;
   sosa:isSampleOf ex:Air ;
   geo:hasGeometry [ 
     a geo:Point ;
-    geo:asWKT "POINT (4.85 45.75)"^^geo:WktLiteral ;
+    geo:asWKT "POINT (4.85 45.75)"^^geo:wktLiteral ;
   ] ;
   sosa:hasProperty qk:Temperature ;
 .
@@ -963,7 +963,7 @@ ex:Air_4575_485 a sosa:Sample ;
   sosa:isSampleOf ex:Air ;
   geo:hasGeometry [ 
     a geo:Point ;
-    geo:asWKT "POINT (4.85 45.75)"^^geo:WktLiteral ;
+    geo:asWKT "POINT (4.85 45.75)"^^geo:wktLiteral ;
   ] ;
   sosa:hasProperty qk:Temperature ;
 .
@@ -1301,7 +1301,7 @@ ex:VCAB-DP1-BP-40_location a sosa:Sample ;
   rdfs:label "location of VCAB-DP1-BP-40"@en ;
   geo:hasGeometry [ 
     a geo:Point ;
-    geo:asWKT "POINT (-120.6195831 35.8648067)"^^geo:WktLiteral ;
+    geo:asWKT "POINT (-120.6195831 35.8648067)"^^geo:wktLiteral ;
   ] ;
   sosa:isSampleOf ex:Earth ;
 .
@@ -1643,7 +1643,7 @@ x-bblocks-metadata:
   itemIdentifier: ogc.sosa.spec-examples.observations
   register: https://opengeospatial.github.io/ogcapi-sosa/build/register.json
   version: '1.0'
-  dateOfLastChange: '2026-10-28'
+  dateOfLastChange: '2026-10-21'
 
 ```
 

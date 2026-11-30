@@ -1,5 +1,5 @@
 Validation report for ogc.sosa.properties.sampling - Sampling Properties
-Generated 2026-10-28T05:48:03.881860+00:00
+Generated 2026-11-30T11:28:42.274225+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -9,26 +9,21 @@ Using result-two-results-fail.ttl from test resources
 === End Files ===
 
 === SHACL ===
+Validation result for _sources/properties/execution/shapes.shacl: 1 violation
 
 ** Validation error **
-Validation result for _sources/properties/execution/shapes.shacl:
-  Validation Report
-  Conforms: False
-  Results (1):
-  Constraint Violation in MaxCountConstraintComponent (http://www.w3.org/ns/shacl#MaxCountConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: [ sh:maxCount Literal("1", datatype=xsd:integer) ; sh:message Literal("Exactly one of sosa:hasResult, sosa:hasSimpleResult or sosa:isResultOf (from the result) is required per execution") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:path [ sh:alternativePath ( sosa:hasResult sosa:hasSimpleResult [ sh:inversePath sosa:isResultOf ] ) ] ]
-  	Focus Node: ex:s1
-  	Result Path: [ sh:alternativePath ( sosa:hasResult sosa:hasSimpleResult [ sh:inversePath sosa:isResultOf ] ) ]
-  	Message: Exactly one of sosa:hasResult, sosa:hasSimpleResult or sosa:isResultOf (from the result) is required per execution
-  
+Violation (sh:MaxCountConstraintComponent):
+  Source shape: <https://www.ogc.org/rules/sosa/#testResult>/sh:property (path sosa:hasResult|sosa:hasSimpleResult|^sosa:isResultOf)
+  Focus node: ex:s1
+  Result path: sosa:hasResult|sosa:hasSimpleResult|^sosa:isResultOf
+  Message: Exactly one of sosa:hasResult, sosa:hasSimpleResult or sosa:isResultOf (from the result) is required per execution
 Focus nodes for _sources/properties/execution/shapes.shacl:
- - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:s1
  - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:s1
- - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
  - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: *none*
  - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:s1
+ - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:s1
+ - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
+ - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*
 
 === End SHACL ===
 

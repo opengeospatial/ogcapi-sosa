@@ -39,7 +39,7 @@ ex:EarthAtmosphere_StE a sosa:MaterialSample ;
   sosa:isSampleOf ex:EarthAtmosphere ;
   sosa:sourceLocation [ 
     a sf:Point ;
-    geo:asWKT "POINT (4.387611 45.437772)"^^geo:WktLiteral ;
+    geo:asWKT "POINT (4.387611 45.437772)"^^geo:wktLiteral ;
   ] ;
 .
 ex:EarthAtmosphere a sosa:FeatureOfInterest ;
@@ -141,7 +141,7 @@ x-bblocks-metadata:
   itemIdentifier: ogc.sosa.spec-examples.samples
   register: https://opengeospatial.github.io/ogcapi-sosa/build/register.json
   version: '1.0'
-  dateOfLastChange: '2026-10-28'
+  dateOfLastChange: '2026-10-20'
 
 ```
 

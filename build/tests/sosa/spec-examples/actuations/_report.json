@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.sosa.spec-examples.actuations - SOSA specification examples: Actuations",
   "bblockName": "SOSA specification examples: Actuations",
   "bblockId": "ogc.sosa.spec-examples.actuations",
-  "generated": "2026-10-28T05:48:04.122461+00:00",
+  "generated": "2026-11-30T11:28:42.560495+00:00",
   "result": true,
   "items": [
     {
@@ -17,6 +17,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/open-window.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -32,7 +33,7 @@
               "filename": "open-window.ttl",
               "size": 13,
               "isError": false,
-              "message": "Output Turtle open-window.ttl created"
+              "message": "Output Turtle open-window.ttl kept as provided"
             }
           ]
         },
@@ -55,28 +56,15 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": [
-                    "ex:A188/sosa:hasSimpleResult"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "ex:A188"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
                     "ex:A188"
                   ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": []
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
                   "nodes": []
@@ -85,10 +73,23 @@
                   "nodes": [
                     "ex:A188"
                   ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "ex:A188"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": []
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": [
+                    "ex:A188/sosa:hasSimpleResult"
+                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:A188/sosa:hasSimpleResult\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:A188\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:A188\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:A188\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:A188\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:A188\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:A188\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:A188/sosa:hasSimpleResult\n"
             }
           ]
         }
@@ -96,6 +97,7 @@
     }
   ],
   "globalErrors": {},
+  "hasWarnings": false,
   "counts": {
     "total": 1,
     "passed": 1,

@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.sosa.spec-examples.observation-collections - SOSA specification examples: Observation Collections",
   "bblockName": "SOSA specification examples: Observation Collections",
   "bblockId": "ogc.sosa.spec-examples.observation-collections",
-  "generated": "2026-10-28T05:48:47.326714+00:00",
+  "generated": "2026-11-30T11:29:17.210007+00:00",
   "result": true,
   "items": [
     {
@@ -17,6 +17,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/UOM-qudt-collection.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -32,7 +33,7 @@
               "filename": "UOM-qudt-collection.ttl",
               "size": 22,
               "isError": false,
-              "message": "Output Turtle UOM-qudt-collection.ttl created"
+              "message": "Output Turtle UOM-qudt-collection.ttl kept as provided"
             }
           ]
         },
@@ -55,35 +56,16 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": [
-                    "ex:OCa134t1/sosa:hasSimpleResult",
-                    "ex:OCa134t3/sosa:hasSimpleResult",
-                    "ex:OCa134t2/sosa:hasSimpleResult"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "ex:OCa134t3",
-                    "ex:OCa134t1",
-                    "ex:OCa134t2"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
-                    "ex:OCa134t3",
                     "ex:OCa134t1",
+                    "ex:OCa134t3",
                     "ex:OCa134t2"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "ex:OCa134"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
@@ -93,25 +75,51 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testFeatureOfInterest>": {
                   "nodes": [
-                    "ex:OCa134t3",
                     "ex:OCa134t1",
+                    "ex:OCa134t3",
                     "ex:OCa134t2"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "ex:OCa134t1",
+                    "ex:OCa134t3",
+                    "ex:OCa134t2"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "ex:OCa134"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": [
+                    "ex:OCa134t2/sosa:hasSimpleResult",
+                    "ex:OCa134t1/sosa:hasSimpleResult",
+                    "ex:OCa134t3/sosa:hasSimpleResult"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:OCa134t1/sosa:hasSimpleResult,ex:OCa134t3/sosa:hasSimpleResult,ex:OCa134t2/sosa:hasSimpleResult\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:OCa134t3,ex:OCa134t1,ex:OCa134t2\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:OCa134t3,ex:OCa134t1,ex:OCa134t2\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:OCa134\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:OCa134\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:OCa134t3,ex:OCa134t1,ex:OCa134t2\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:OCa134t1,ex:OCa134t3,ex:OCa134t2\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:OCa134\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:OCa134t1,ex:OCa134t3,ex:OCa134t2\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:OCa134t1,ex:OCa134t3,ex:OCa134t2\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:OCa134\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:OCa134t2/sosa:hasSimpleResult,ex:OCa134t1/sosa:hasSimpleResult,ex:OCa134t3/sosa:hasSimpleResult\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "ex:OCa134t1",
+                    "ex:OCa134t3",
+                    "ex:OCa134t2"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
                     "ex:OCa134"
@@ -119,17 +127,10 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "ex:OCa134t3",
-                    "ex:OCa134t1",
-                    "ex:OCa134t2"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:OCa134\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:OCa134t3,ex:OCa134t1,ex:OCa134t2\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:OCa134t1,ex:OCa134t3,ex:OCa134t2\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:OCa134\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -147,6 +148,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/timeseries-oc.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -162,7 +164,7 @@
               "filename": "timeseries-oc.ttl",
               "size": 41,
               "isError": false,
-              "message": "Output Turtle timeseries-oc.ttl created"
+              "message": "Output Turtle timeseries-oc.ttl kept as provided"
             }
           ]
         },
@@ -185,37 +187,17 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": [
-                    "ex:t3/sosa:hasSimpleResult",
-                    "ex:t1/sosa:hasSimpleResult",
-                    "ex:t2/sosa:hasSimpleResult"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "ex:t2",
-                    "ex:t4",
-                    "ex:t1",
-                    "ex:t3"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
-                    "ex:t2",
+                    "ex:t3",
                     "ex:t4",
                     "ex:t1",
-                    "ex:t3"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "ex:ts159c"
+                    "ex:t2"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
@@ -225,26 +207,54 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testFeatureOfInterest>": {
                   "nodes": [
-                    "ex:t2",
+                    "ex:t3",
                     "ex:t4",
                     "ex:t1",
-                    "ex:t3"
+                    "ex:t2"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "ex:t3",
+                    "ex:t4",
+                    "ex:t1",
+                    "ex:t2"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "ex:ts159c"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": [
+                    "ex:t2/sosa:hasSimpleResult",
+                    "ex:t1/sosa:hasSimpleResult",
+                    "ex:t3/sosa:hasSimpleResult"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:t3/sosa:hasSimpleResult,ex:t1/sosa:hasSimpleResult,ex:t2/sosa:hasSimpleResult\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:t2,ex:t4,ex:t1,ex:t3\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:t2,ex:t4,ex:t1,ex:t3\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:ts159c\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:ts159c\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:t2,ex:t4,ex:t1,ex:t3\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:t3,ex:t4,ex:t1,ex:t2\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:ts159c\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:t3,ex:t4,ex:t1,ex:t2\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:t3,ex:t4,ex:t1,ex:t2\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:ts159c\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:t2/sosa:hasSimpleResult,ex:t1/sosa:hasSimpleResult,ex:t3/sosa:hasSimpleResult\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "ex:t3",
+                    "ex:t4",
+                    "ex:t1",
+                    "ex:t2"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
                     "ex:ts159c"
@@ -252,18 +262,10 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "ex:t2",
-                    "ex:t4",
-                    "ex:t1",
-                    "ex:t3"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:ts159c\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:t2,ex:t4,ex:t1,ex:t3\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:t3,ex:t4,ex:t1,ex:t2\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:ts159c\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -281,6 +283,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/tests/ObservationCollection/OCrule1.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -296,7 +299,7 @@
               "filename": "OCrule1.ttl",
               "size": 28,
               "isError": false,
-              "message": "Output Turtle OCrule1.ttl created"
+              "message": "Output Turtle OCrule1.ttl kept as provided"
             }
           ]
         },
@@ -319,32 +322,15 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": [
-                    "ex:a12/sosa:hasSimpleResult",
-                    "ex:a11/sosa:hasSimpleResult"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "ex:a12",
-                    "ex:a11"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
-                    "ex:a12",
-                    "ex:a11"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "ex:oc1"
+                    "ex:a11",
+                    "ex:a12"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
@@ -354,24 +340,47 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testFeatureOfInterest>": {
                   "nodes": [
-                    "ex:a12",
-                    "ex:a11"
+                    "ex:a11",
+                    "ex:a12"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "ex:a11",
+                    "ex:a12"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "ex:oc1"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": [
+                    "ex:a11/sosa:hasSimpleResult",
+                    "ex:a12/sosa:hasSimpleResult"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:a12/sosa:hasSimpleResult,ex:a11/sosa:hasSimpleResult\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:a12,ex:a11\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:a12,ex:a11\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:oc1\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:oc1\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:a12,ex:a11\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:a11,ex:a12\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:oc1\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:a11,ex:a12\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:a11,ex:a12\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:oc1\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:a11/sosa:hasSimpleResult,ex:a12/sosa:hasSimpleResult\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "ex:a11",
+                    "ex:a12"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
                     "ex:oc1"
@@ -379,16 +388,10 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "ex:a12",
-                    "ex:a11"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:oc1\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:a12,ex:a11\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:a11,ex:a12\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:oc1\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -406,6 +409,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/tests/ObservationCollection/OCrule2.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -421,7 +425,7 @@
               "filename": "OCrule2.ttl",
               "size": 29,
               "isError": false,
-              "message": "Output Turtle OCrule2.ttl created"
+              "message": "Output Turtle OCrule2.ttl kept as provided"
             }
           ]
         },
@@ -444,32 +448,15 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": [
-                    "ex:a22/sosa:hasSimpleResult",
-                    "ex:a21/sosa:hasSimpleResult"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "ex:a21",
-                    "ex:a22"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
                     "ex:a21",
                     "ex:a22"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "ex:oc2"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
@@ -482,21 +469,44 @@
                     "ex:a21",
                     "ex:a22"
                   ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "ex:a21",
+                    "ex:a22"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "ex:oc2"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": [
+                    "ex:a21/sosa:hasSimpleResult",
+                    "ex:a22/sosa:hasSimpleResult"
+                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:a22/sosa:hasSimpleResult,ex:a21/sosa:hasSimpleResult\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:a21,ex:a22\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:a21,ex:a22\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:oc2\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:oc2\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:a21,ex:a22\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:a21,ex:a22\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:oc2\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:a21,ex:a22\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:a21,ex:a22\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:oc2\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:a21/sosa:hasSimpleResult,ex:a22/sosa:hasSimpleResult\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "ex:a21",
+                    "ex:a22"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
                     "ex:oc2"
@@ -504,16 +514,10 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "ex:a21",
-                    "ex:a22"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:oc2\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:a21,ex:a22\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:a21,ex:a22\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:oc2\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -531,6 +535,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/tests/ObservationCollection/OCrule3.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -546,7 +551,7 @@
               "filename": "OCrule3.ttl",
               "size": 30,
               "isError": false,
-              "message": "Output Turtle OCrule3.ttl created"
+              "message": "Output Turtle OCrule3.ttl kept as provided"
             }
           ]
         },
@@ -569,32 +574,15 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": [
-                    "ex:a32/sosa:hasSimpleResult",
-                    "ex:a31/sosa:hasSimpleResult"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "ex:a31",
-                    "ex:a32"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
-                    "ex:a31",
-                    "ex:a32"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "ex:oc3"
+                    "ex:a32",
+                    "ex:a31"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
@@ -604,24 +592,47 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testFeatureOfInterest>": {
                   "nodes": [
-                    "ex:a31",
-                    "ex:a32"
+                    "ex:a32",
+                    "ex:a31"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "ex:a32",
+                    "ex:a31"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "ex:oc3"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": [
+                    "ex:a31/sosa:hasSimpleResult",
+                    "ex:a32/sosa:hasSimpleResult"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:a32/sosa:hasSimpleResult,ex:a31/sosa:hasSimpleResult\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:a31,ex:a32\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:a31,ex:a32\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:oc3\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:oc3\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:a31,ex:a32\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:a32,ex:a31\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:oc3\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:a32,ex:a31\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:a32,ex:a31\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:oc3\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:a31/sosa:hasSimpleResult,ex:a32/sosa:hasSimpleResult\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "ex:a32",
+                    "ex:a31"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
                     "ex:oc3"
@@ -629,16 +640,10 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "ex:a31",
-                    "ex:a32"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:oc3\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:a31,ex:a32\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:a32,ex:a31\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:oc3\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -656,6 +661,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/tests/ObservationCollection/OCrule4.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -671,7 +677,7 @@
               "filename": "OCrule4.ttl",
               "size": 36,
               "isError": false,
-              "message": "Output Turtle OCrule4.ttl created"
+              "message": "Output Turtle OCrule4.ttl kept as provided"
             }
           ]
         },
@@ -694,32 +700,15 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": [
-                    "ex:a42/sosa:hasSimpleResult",
-                    "ex:a41/sosa:hasSimpleResult"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "ex:a42",
-                    "ex:a41"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
                     "ex:a42",
                     "ex:a41"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "ex:oc4"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
@@ -732,21 +721,44 @@
                     "ex:a42",
                     "ex:a41"
                   ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "ex:a42",
+                    "ex:a41"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "ex:oc4"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": [
+                    "ex:a41/sosa:hasSimpleResult",
+                    "ex:a42/sosa:hasSimpleResult"
+                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:a42/sosa:hasSimpleResult,ex:a41/sosa:hasSimpleResult\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:a42,ex:a41\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:a42,ex:a41\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:oc4\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:oc4\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:a42,ex:a41\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:a42,ex:a41\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:oc4\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:a42,ex:a41\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:a42,ex:a41\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:oc4\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:a41/sosa:hasSimpleResult,ex:a42/sosa:hasSimpleResult\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "ex:a42",
+                    "ex:a41"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
                     "ex:oc4"
@@ -754,16 +766,10 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "ex:a42",
-                    "ex:a41"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:oc4\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:a42,ex:a41\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:a42,ex:a41\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:oc4\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -781,6 +787,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/tests/ObservationCollection/OCrule5.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -796,7 +803,7 @@
               "filename": "OCrule5.ttl",
               "size": 44,
               "isError": false,
-              "message": "Output Turtle OCrule5.ttl created"
+              "message": "Output Turtle OCrule5.ttl kept as provided"
             }
           ]
         },
@@ -819,32 +826,15 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": [
-                    "ex:a52/sosa:hasSimpleResult",
-                    "ex:a51/sosa:hasSimpleResult"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "ex:a52",
-                    "ex:a51"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
-                    "ex:a52",
-                    "ex:a51"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "ex:oc5"
+                    "ex:a51",
+                    "ex:a52"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
@@ -854,24 +844,47 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testFeatureOfInterest>": {
                   "nodes": [
-                    "ex:a52",
-                    "ex:a51"
+                    "ex:a51",
+                    "ex:a52"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "ex:a51",
+                    "ex:a52"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "ex:oc5"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": [
+                    "ex:a51/sosa:hasSimpleResult",
+                    "ex:a52/sosa:hasSimpleResult"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:a52/sosa:hasSimpleResult,ex:a51/sosa:hasSimpleResult\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:a52,ex:a51\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:a52,ex:a51\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:oc5\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:oc5\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:a52,ex:a51\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:a51,ex:a52\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:oc5\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:a51,ex:a52\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:a51,ex:a52\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:oc5\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:a51/sosa:hasSimpleResult,ex:a52/sosa:hasSimpleResult\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "ex:a51",
+                    "ex:a52"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
                     "ex:oc5"
@@ -879,16 +892,10 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "ex:a52",
-                    "ex:a51"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:oc5\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:a52,ex:a51\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:a51,ex:a52\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:oc5\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -906,6 +913,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/PlannedObservationCollection.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -919,9 +927,9 @@
               "op": "ttl-create",
               "empty": false,
               "filename": "PlannedObservationCollection.ttl",
-              "size": 10,
+              "size": 26,
               "isError": false,
-              "message": "Output Turtle PlannedObservationCollection.ttl created"
+              "message": "Output Turtle PlannedObservationCollection.ttl kept as provided"
             }
           ]
         },
@@ -944,61 +952,61 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                "<https://www.ogc.org/rules/sosa/#testResult>": {
+                  "nodes": []
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
+                  "nodes": [
+                    "ex:ObsColMCNSF"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testFeatureOfInterest>": {
                   "nodes": []
                 },
                 "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
                   "nodes": []
                 },
-                "<https://www.ogc.org/rules/sosa/#testResult>": {
-                  "nodes": []
-                },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
                   "nodes": [
-                    "ex:ObsColpH"
+                    "ex:ObsColMCNSF"
                   ]
                 },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
-                  "nodes": [
-                    "ex:ObsColpH"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testFeatureOfInterest>": {
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:ObsColpH\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:ObsColpH\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: *none*\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:ObsColMCNSF\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:ObsColMCNSF\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": []
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
-                    "ex:ObsColpH"
+                    "ex:ObsColMCNSF"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:ObsColpH\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: *none*\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:ObsColMCNSF\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -1016,6 +1024,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/ex6.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -1031,7 +1040,7 @@
               "filename": "ex6.ttl",
               "size": 10,
               "isError": false,
-              "message": "Output Turtle ex6.ttl created"
+              "message": "Output Turtle ex6.ttl kept as provided"
             }
           ]
         },
@@ -1058,29 +1067,15 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>",
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>",
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "ex:TemperatureSensorOperatingRange"
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>",
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
@@ -1090,24 +1085,44 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testFeatureOfInterest>": {
                   "nodes": [
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>",
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>"
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>",
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>"
                   ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>",
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "ex:TemperatureSensorOperatingRange"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:TemperatureSensorOperatingRange\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:TemperatureSensorOperatingRange\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:TemperatureSensorOperatingRange\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:TemperatureSensorOperatingRange\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>",
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
                     "ex:TemperatureSensorOperatingRange"
@@ -1115,16 +1130,10 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>",
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:TemperatureSensorOperatingRange\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:TemperatureSensorOperatingRange\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -1142,6 +1151,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/ex7.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -1157,7 +1167,7 @@
               "filename": "ex7.ttl",
               "size": 18,
               "isError": false,
-              "message": "Output Turtle ex7.ttl created"
+              "message": "Output Turtle ex7.ttl kept as provided"
             }
           ]
         },
@@ -1184,29 +1194,15 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>",
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>",
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/moreSpecificTemperatureSensorOperatingRange>"
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>",
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
@@ -1216,24 +1212,44 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testFeatureOfInterest>": {
                   "nodes": [
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>",
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>"
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>",
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>"
                   ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>",
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/moreSpecificTemperatureSensorOperatingRange>"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/moreSpecificTemperatureSensorOperatingRange>\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/moreSpecificTemperatureSensorOperatingRange>\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/moreSpecificTemperatureSensorOperatingRange>\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/moreSpecificTemperatureSensorOperatingRange>\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>",
+                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
                     "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/moreSpecificTemperatureSensorOperatingRange>"
@@ -1241,16 +1257,10 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>",
-                    "<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/moreSpecificTemperatureSensorOperatingRange>\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/2>,<https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/Observation/1>\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: <https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/moreSpecificTemperatureSensorOperatingRange>\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -1268,6 +1278,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/InkBird-IBS-TH2-survivable-conditions.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -1283,7 +1294,7 @@
               "filename": "InkBird-IBS-TH2-survivable-conditions.ttl",
               "size": 18,
               "isError": false,
-              "message": "Output Turtle InkBird-IBS-TH2-survivable-conditions.ttl created"
+              "message": "Output Turtle InkBird-IBS-TH2-survivable-conditions.ttl kept as provided"
             }
           ]
         },
@@ -1310,29 +1321,15 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "ex:IBSTH2SurvivalRange/sosa:hasMember",
-                    "ex:IBSTH2SurvivalRange/sosa:hasMember"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
                     "ex:IBSTH2SurvivalRange/sosa:hasMember",
                     "ex:IBSTH2SurvivalRange/sosa:hasMember"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "ex:IBSTH2SurvivalRange"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
@@ -1345,21 +1342,41 @@
                     "ex:IBSTH2SurvivalRange/sosa:hasMember",
                     "ex:IBSTH2SurvivalRange/sosa:hasMember"
                   ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "ex:IBSTH2SurvivalRange/sosa:hasMember",
+                    "ex:IBSTH2SurvivalRange/sosa:hasMember"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "ex:IBSTH2SurvivalRange"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:IBSTH2SurvivalRange/sosa:hasMember,ex:IBSTH2SurvivalRange/sosa:hasMember\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:IBSTH2SurvivalRange/sosa:hasMember,ex:IBSTH2SurvivalRange/sosa:hasMember\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:IBSTH2SurvivalRange\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:IBSTH2SurvivalRange\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:IBSTH2SurvivalRange/sosa:hasMember,ex:IBSTH2SurvivalRange/sosa:hasMember\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:IBSTH2SurvivalRange/sosa:hasMember,ex:IBSTH2SurvivalRange/sosa:hasMember\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:IBSTH2SurvivalRange\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:IBSTH2SurvivalRange/sosa:hasMember,ex:IBSTH2SurvivalRange/sosa:hasMember\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:IBSTH2SurvivalRange/sosa:hasMember,ex:IBSTH2SurvivalRange/sosa:hasMember\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:IBSTH2SurvivalRange\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "ex:IBSTH2SurvivalRange/sosa:hasMember",
+                    "ex:IBSTH2SurvivalRange/sosa:hasMember"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
                     "ex:IBSTH2SurvivalRange"
@@ -1367,16 +1384,10 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "ex:IBSTH2SurvivalRange/sosa:hasMember",
-                    "ex:IBSTH2SurvivalRange/sosa:hasMember"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:IBSTH2SurvivalRange\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:IBSTH2SurvivalRange/sosa:hasMember,ex:IBSTH2SurvivalRange/sosa:hasMember\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:IBSTH2SurvivalRange/sosa:hasMember,ex:IBSTH2SurvivalRange/sosa:hasMember\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:IBSTH2SurvivalRange\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -1394,6 +1405,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/IBS-TH2-PLUS-capabilities.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -1409,7 +1421,7 @@
               "filename": "IBS-TH2-PLUS-capabilities.ttl",
               "size": 40,
               "isError": false,
-              "message": "Output Turtle IBS-TH2-PLUS-capabilities.ttl created"
+              "message": "Output Turtle IBS-TH2-PLUS-capabilities.ttl kept as provided"
             }
           ]
         },
@@ -1436,36 +1448,18 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember",
-                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
-                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember",
-                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
-                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
-                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember",
                     "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
                     "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember",
                     "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
-                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "sensor:IBS-TH2-Plus-T-systemCapability",
-                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions"
+                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
+                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
@@ -1476,27 +1470,54 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testFeatureOfInterest>": {
                   "nodes": [
-                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember",
                     "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
                     "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember",
                     "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
-                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember"
+                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
+                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember"
                   ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
+                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember",
+                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
+                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
+                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "sensor:IBS-TH2-Plus-T-systemCapability",
+                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: sensor:IBS-TH2-Plus-T-systemCapability,sensor:IBS-TH2-Plus-T-normalHumidityConditions\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: sensor:IBS-TH2-Plus-T-systemCapability,sensor:IBS-TH2-Plus-T-normalHumidityConditions\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: sensor:IBS-TH2-Plus-T-systemCapability,sensor:IBS-TH2-Plus-T-normalHumidityConditions\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: sensor:IBS-TH2-Plus-T-systemCapability,sensor:IBS-TH2-Plus-T-normalHumidityConditions\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
+                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember",
+                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
+                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
+                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
                     "sensor:IBS-TH2-Plus-T-systemCapability",
@@ -1505,19 +1526,10 @@
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember",
-                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
-                    "sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember",
-                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember",
-                    "sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: sensor:IBS-TH2-Plus-T-systemCapability,sensor:IBS-TH2-Plus-T-normalHumidityConditions\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-systemCapability/sosa:hasMember,sensor:IBS-TH2-Plus-T-normalHumidityConditions/sosa:hasMember\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: sensor:IBS-TH2-Plus-T-systemCapability,sensor:IBS-TH2-Plus-T-normalHumidityConditions\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -1535,6 +1547,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/dht22.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -1550,7 +1563,7 @@
               "filename": "dht22.ttl",
               "size": 227,
               "isError": false,
-              "message": "Output Turtle dht22.ttl created"
+              "message": "Output Turtle dht22.ttl kept as provided"
             }
           ]
         },
@@ -1577,143 +1590,143 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": [
-                    "ex:minimumOperatingTemperature/sosa:hasSimpleResult",
-                    "ex:mimimalOperatingInputVoltage/sosa:hasSimpleResult",
-                    "ex:maximumOperatingInputVoltage/sosa:hasSimpleResult",
-                    "ex:nominalOperatingInputVoltage/sosa:hasSimpleResult"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "ex:DHT22_4578_minimumMeasureableTemperature",
-                    "ex:maximumOperatingHumidity",
-                    "ex:mimimalOperatingInputVoltage",
-                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
-                    "ex:minimumOperatingTemperature",
-                    "ex:DHT22_4578_RelativeHumidityFrequency",
-                    "ex:minimumOperatingHumidity",
-                    "ex:nominalOperatingInputVoltage",
-                    "ex:maximumOperatingTemperature",
-                    "ex:maximumOperatingInputVoltage",
-                    "ex:DHT22_4578_minimumMeasureableRelativeHumidity",
-                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
-                    "ex:DHT22_4578_TemperatureMeasurementFrequency",
-                    "ex:DHT22_4578_maximumMeasureableTemperature",
-                    "ex:observation_1087",
-                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
-                    "ex:DHT22_4578_minimumMeasureableTemperature",
-                    "ex:maximumOperatingHumidity",
-                    "ex:mimimalOperatingInputVoltage",
-                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
-                    "ex:minimumOperatingTemperature",
-                    "ex:DHT22_4578_RelativeHumidityFrequency",
                     "ex:minimumOperatingHumidity",
-                    "ex:nominalOperatingInputVoltage",
-                    "ex:maximumOperatingTemperature",
-                    "ex:maximumOperatingInputVoltage",
                     "ex:DHT22_4578_minimumMeasureableRelativeHumidity",
-                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
+                    "ex:observation_1087",
+                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
+                    "ex:DHT22_4578_minimumMeasureableTemperature",
                     "ex:DHT22_4578_TemperatureMeasurementFrequency",
                     "ex:DHT22_4578_maximumMeasureableTemperature",
-                    "ex:observation_1087",
-                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "ex:DHT22_4578_TemperatureSensorCapabilities",
-                    "ex:DHT22_4578_HumiditySensorCapabilities",
-                    "ex:DHT22_4578_HumiditySensorNormalOperatingConditions",
-                    "ex:DHT22_4578_TemperatureSensorNormalOperatingConditions"
+                    "ex:maximumOperatingInputVoltage",
+                    "ex:DHT22_4578_RelativeHumidityFrequency",
+                    "ex:minimumOperatingTemperature",
+                    "ex:nominalOperatingInputVoltage",
+                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
+                    "ex:maximumOperatingTemperature",
+                    "ex:maximumOperatingHumidity",
+                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity",
+                    "ex:mimimalOperatingInputVoltage"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
                   "nodes": [
-                    "ex:DHT22_4578_TemperatureSensorCapabilities",
-                    "ex:DHT22_4578_HumiditySensorCapabilities",
                     "ex:DHT22_4578_HumiditySensorNormalOperatingConditions",
-                    "ex:DHT22_4578_TemperatureSensorNormalOperatingConditions"
+                    "ex:DHT22_4578_TemperatureSensorCapabilities",
+                    "ex:DHT22_4578_TemperatureSensorNormalOperatingConditions",
+                    "ex:DHT22_4578_HumiditySensorCapabilities"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testFeatureOfInterest>": {
                   "nodes": [
-                    "ex:DHT22_4578_minimumMeasureableTemperature",
-                    "ex:maximumOperatingHumidity",
-                    "ex:mimimalOperatingInputVoltage",
-                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
-                    "ex:minimumOperatingTemperature",
-                    "ex:DHT22_4578_RelativeHumidityFrequency",
                     "ex:minimumOperatingHumidity",
-                    "ex:nominalOperatingInputVoltage",
-                    "ex:maximumOperatingTemperature",
-                    "ex:maximumOperatingInputVoltage",
                     "ex:DHT22_4578_minimumMeasureableRelativeHumidity",
-                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
+                    "ex:observation_1087",
+                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
+                    "ex:DHT22_4578_minimumMeasureableTemperature",
                     "ex:DHT22_4578_TemperatureMeasurementFrequency",
                     "ex:DHT22_4578_maximumMeasureableTemperature",
+                    "ex:maximumOperatingInputVoltage",
+                    "ex:DHT22_4578_RelativeHumidityFrequency",
+                    "ex:minimumOperatingTemperature",
+                    "ex:nominalOperatingInputVoltage",
+                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
+                    "ex:maximumOperatingTemperature",
+                    "ex:maximumOperatingHumidity",
+                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity",
+                    "ex:mimimalOperatingInputVoltage"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "ex:minimumOperatingHumidity",
+                    "ex:DHT22_4578_minimumMeasureableRelativeHumidity",
                     "ex:observation_1087",
-                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity"
+                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
+                    "ex:DHT22_4578_minimumMeasureableTemperature",
+                    "ex:DHT22_4578_TemperatureMeasurementFrequency",
+                    "ex:DHT22_4578_maximumMeasureableTemperature",
+                    "ex:maximumOperatingInputVoltage",
+                    "ex:DHT22_4578_RelativeHumidityFrequency",
+                    "ex:minimumOperatingTemperature",
+                    "ex:nominalOperatingInputVoltage",
+                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
+                    "ex:maximumOperatingTemperature",
+                    "ex:maximumOperatingHumidity",
+                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity",
+                    "ex:mimimalOperatingInputVoltage"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "ex:DHT22_4578_HumiditySensorNormalOperatingConditions",
+                    "ex:DHT22_4578_TemperatureSensorCapabilities",
+                    "ex:DHT22_4578_TemperatureSensorNormalOperatingConditions",
+                    "ex:DHT22_4578_HumiditySensorCapabilities"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": [
+                    "ex:mimimalOperatingInputVoltage/sosa:hasSimpleResult",
+                    "ex:maximumOperatingInputVoltage/sosa:hasSimpleResult",
+                    "ex:nominalOperatingInputVoltage/sosa:hasSimpleResult",
+                    "ex:minimumOperatingTemperature/sosa:hasSimpleResult"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:minimumOperatingTemperature/sosa:hasSimpleResult,ex:mimimalOperatingInputVoltage/sosa:hasSimpleResult,ex:maximumOperatingInputVoltage/sosa:hasSimpleResult,ex:nominalOperatingInputVoltage/sosa:hasSimpleResult\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:DHT22_4578_minimumMeasureableTemperature,ex:maximumOperatingHumidity,ex:mimimalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:minimumOperatingTemperature,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingHumidity,ex:nominalOperatingInputVoltage,ex:maximumOperatingTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:observation_1087,ex:DHT22_4578_maximumMeasureableRelativeHumidity\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:DHT22_4578_minimumMeasureableTemperature,ex:maximumOperatingHumidity,ex:mimimalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:minimumOperatingTemperature,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingHumidity,ex:nominalOperatingInputVoltage,ex:maximumOperatingTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:observation_1087,ex:DHT22_4578_maximumMeasureableRelativeHumidity\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:DHT22_4578_TemperatureSensorCapabilities,ex:DHT22_4578_HumiditySensorCapabilities,ex:DHT22_4578_HumiditySensorNormalOperatingConditions,ex:DHT22_4578_TemperatureSensorNormalOperatingConditions\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:DHT22_4578_TemperatureSensorCapabilities,ex:DHT22_4578_HumiditySensorCapabilities,ex:DHT22_4578_HumiditySensorNormalOperatingConditions,ex:DHT22_4578_TemperatureSensorNormalOperatingConditions\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:DHT22_4578_minimumMeasureableTemperature,ex:maximumOperatingHumidity,ex:mimimalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:minimumOperatingTemperature,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingHumidity,ex:nominalOperatingInputVoltage,ex:maximumOperatingTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:observation_1087,ex:DHT22_4578_maximumMeasureableRelativeHumidity\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:minimumOperatingHumidity,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:observation_1087,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:DHT22_4578_minimumMeasureableTemperature,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingTemperature,ex:nominalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:maximumOperatingTemperature,ex:maximumOperatingHumidity,ex:DHT22_4578_maximumMeasureableRelativeHumidity,ex:mimimalOperatingInputVoltage\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:DHT22_4578_HumiditySensorNormalOperatingConditions,ex:DHT22_4578_TemperatureSensorCapabilities,ex:DHT22_4578_TemperatureSensorNormalOperatingConditions,ex:DHT22_4578_HumiditySensorCapabilities\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:minimumOperatingHumidity,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:observation_1087,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:DHT22_4578_minimumMeasureableTemperature,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingTemperature,ex:nominalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:maximumOperatingTemperature,ex:maximumOperatingHumidity,ex:DHT22_4578_maximumMeasureableRelativeHumidity,ex:mimimalOperatingInputVoltage\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:minimumOperatingHumidity,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:observation_1087,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:DHT22_4578_minimumMeasureableTemperature,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingTemperature,ex:nominalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:maximumOperatingTemperature,ex:maximumOperatingHumidity,ex:DHT22_4578_maximumMeasureableRelativeHumidity,ex:mimimalOperatingInputVoltage\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:DHT22_4578_HumiditySensorNormalOperatingConditions,ex:DHT22_4578_TemperatureSensorCapabilities,ex:DHT22_4578_TemperatureSensorNormalOperatingConditions,ex:DHT22_4578_HumiditySensorCapabilities\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:mimimalOperatingInputVoltage/sosa:hasSimpleResult,ex:maximumOperatingInputVoltage/sosa:hasSimpleResult,ex:nominalOperatingInputVoltage/sosa:hasSimpleResult,ex:minimumOperatingTemperature/sosa:hasSimpleResult\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "ex:minimumOperatingHumidity",
+                    "ex:DHT22_4578_minimumMeasureableRelativeHumidity",
+                    "ex:observation_1087",
+                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
+                    "ex:DHT22_4578_minimumMeasureableTemperature",
+                    "ex:DHT22_4578_TemperatureMeasurementFrequency",
+                    "ex:DHT22_4578_maximumMeasureableTemperature",
+                    "ex:maximumOperatingInputVoltage",
+                    "ex:DHT22_4578_RelativeHumidityFrequency",
+                    "ex:minimumOperatingTemperature",
+                    "ex:nominalOperatingInputVoltage",
+                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
+                    "ex:maximumOperatingTemperature",
+                    "ex:maximumOperatingHumidity",
+                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity",
+                    "ex:mimimalOperatingInputVoltage"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
-                    "ex:DHT22_4578_HumiditySensorCapabilities",
-                    "ex:DHT22_4578_TemperatureSensorCapabilities",
+                    "ex:DHT22_4578_TemperatureSensorNormalOperatingConditions",
                     "ex:DHT22_4578_HumiditySensorNormalOperatingConditions",
-                    "ex:DHT22_4578_TemperatureSensorNormalOperatingConditions"
+                    "ex:DHT22_4578_TemperatureSensorCapabilities",
+                    "ex:DHT22_4578_HumiditySensorCapabilities"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "ex:DHT22_4578_minimumMeasureableTemperature",
-                    "ex:maximumOperatingHumidity",
-                    "ex:mimimalOperatingInputVoltage",
-                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
-                    "ex:minimumOperatingTemperature",
-                    "ex:DHT22_4578_RelativeHumidityFrequency",
-                    "ex:minimumOperatingHumidity",
-                    "ex:nominalOperatingInputVoltage",
-                    "ex:maximumOperatingTemperature",
-                    "ex:maximumOperatingInputVoltage",
-                    "ex:DHT22_4578_minimumMeasureableRelativeHumidity",
-                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
-                    "ex:DHT22_4578_TemperatureMeasurementFrequency",
-                    "ex:DHT22_4578_maximumMeasureableTemperature",
-                    "ex:observation_1087",
-                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:DHT22_4578_HumiditySensorCapabilities,ex:DHT22_4578_TemperatureSensorCapabilities,ex:DHT22_4578_HumiditySensorNormalOperatingConditions,ex:DHT22_4578_TemperatureSensorNormalOperatingConditions\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:DHT22_4578_minimumMeasureableTemperature,ex:maximumOperatingHumidity,ex:mimimalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:minimumOperatingTemperature,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingHumidity,ex:nominalOperatingInputVoltage,ex:maximumOperatingTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:observation_1087,ex:DHT22_4578_maximumMeasureableRelativeHumidity\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:minimumOperatingHumidity,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:observation_1087,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:DHT22_4578_minimumMeasureableTemperature,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingTemperature,ex:nominalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:maximumOperatingTemperature,ex:maximumOperatingHumidity,ex:DHT22_4578_maximumMeasureableRelativeHumidity,ex:mimimalOperatingInputVoltage\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:DHT22_4578_TemperatureSensorNormalOperatingConditions,ex:DHT22_4578_HumiditySensorNormalOperatingConditions,ex:DHT22_4578_TemperatureSensorCapabilities,ex:DHT22_4578_HumiditySensorCapabilities\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -1731,6 +1744,7 @@
         "sourceUrl": "https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/dht22.ttl"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -1746,7 +1760,7 @@
               "filename": "dht22--DHT22_4578_TemperatureSensorCapabilities.ttl",
               "size": 227,
               "isError": false,
-              "message": "Output Turtle dht22--DHT22_4578_TemperatureSensorCapabilities.ttl created"
+              "message": "Output Turtle dht22--DHT22_4578_TemperatureSensorCapabilities.ttl kept as provided"
             }
           ]
         },
@@ -1773,143 +1787,143 @@
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/execution/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/execution/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/execution/shapes.shacl",
               "focusNodes": {
-                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
-                  "nodes": [
-                    "ex:minimumOperatingTemperature/sosa:hasSimpleResult",
-                    "ex:mimimalOperatingInputVoltage/sosa:hasSimpleResult",
-                    "ex:maximumOperatingInputVoltage/sosa:hasSimpleResult",
-                    "ex:nominalOperatingInputVoltage/sosa:hasSimpleResult"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
-                  "nodes": [
-                    "ex:DHT22_4578_minimumMeasureableTemperature",
-                    "ex:maximumOperatingHumidity",
-                    "ex:mimimalOperatingInputVoltage",
-                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
-                    "ex:minimumOperatingTemperature",
-                    "ex:DHT22_4578_RelativeHumidityFrequency",
-                    "ex:minimumOperatingHumidity",
-                    "ex:nominalOperatingInputVoltage",
-                    "ex:maximumOperatingTemperature",
-                    "ex:maximumOperatingInputVoltage",
-                    "ex:DHT22_4578_minimumMeasureableRelativeHumidity",
-                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
-                    "ex:DHT22_4578_TemperatureMeasurementFrequency",
-                    "ex:DHT22_4578_maximumMeasureableTemperature",
-                    "ex:observation_1087",
-                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity"
-                  ]
-                },
                 "<https://www.ogc.org/rules/sosa/#testResult>": {
                   "nodes": [
-                    "ex:DHT22_4578_minimumMeasureableTemperature",
-                    "ex:maximumOperatingHumidity",
-                    "ex:mimimalOperatingInputVoltage",
-                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
-                    "ex:minimumOperatingTemperature",
-                    "ex:DHT22_4578_RelativeHumidityFrequency",
                     "ex:minimumOperatingHumidity",
-                    "ex:nominalOperatingInputVoltage",
-                    "ex:maximumOperatingTemperature",
-                    "ex:maximumOperatingInputVoltage",
                     "ex:DHT22_4578_minimumMeasureableRelativeHumidity",
-                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
+                    "ex:observation_1087",
+                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
+                    "ex:DHT22_4578_minimumMeasureableTemperature",
                     "ex:DHT22_4578_TemperatureMeasurementFrequency",
                     "ex:DHT22_4578_maximumMeasureableTemperature",
-                    "ex:observation_1087",
-                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity"
-                  ]
-                },
-                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
-                  "nodes": [
-                    "ex:DHT22_4578_TemperatureSensorCapabilities",
-                    "ex:DHT22_4578_HumiditySensorCapabilities",
-                    "ex:DHT22_4578_HumiditySensorNormalOperatingConditions",
-                    "ex:DHT22_4578_TemperatureSensorNormalOperatingConditions"
+                    "ex:maximumOperatingInputVoltage",
+                    "ex:DHT22_4578_RelativeHumidityFrequency",
+                    "ex:minimumOperatingTemperature",
+                    "ex:nominalOperatingInputVoltage",
+                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
+                    "ex:maximumOperatingTemperature",
+                    "ex:maximumOperatingHumidity",
+                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity",
+                    "ex:mimimalOperatingInputVoltage"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>": {
                   "nodes": [
-                    "ex:DHT22_4578_TemperatureSensorCapabilities",
-                    "ex:DHT22_4578_HumiditySensorCapabilities",
                     "ex:DHT22_4578_HumiditySensorNormalOperatingConditions",
-                    "ex:DHT22_4578_TemperatureSensorNormalOperatingConditions"
+                    "ex:DHT22_4578_TemperatureSensorCapabilities",
+                    "ex:DHT22_4578_TemperatureSensorNormalOperatingConditions",
+                    "ex:DHT22_4578_HumiditySensorCapabilities"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testFeatureOfInterest>": {
                   "nodes": [
-                    "ex:DHT22_4578_minimumMeasureableTemperature",
-                    "ex:maximumOperatingHumidity",
-                    "ex:mimimalOperatingInputVoltage",
-                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
-                    "ex:minimumOperatingTemperature",
-                    "ex:DHT22_4578_RelativeHumidityFrequency",
                     "ex:minimumOperatingHumidity",
-                    "ex:nominalOperatingInputVoltage",
-                    "ex:maximumOperatingTemperature",
-                    "ex:maximumOperatingInputVoltage",
                     "ex:DHT22_4578_minimumMeasureableRelativeHumidity",
-                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
+                    "ex:observation_1087",
+                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
+                    "ex:DHT22_4578_minimumMeasureableTemperature",
                     "ex:DHT22_4578_TemperatureMeasurementFrequency",
                     "ex:DHT22_4578_maximumMeasureableTemperature",
+                    "ex:maximumOperatingInputVoltage",
+                    "ex:DHT22_4578_RelativeHumidityFrequency",
+                    "ex:minimumOperatingTemperature",
+                    "ex:nominalOperatingInputVoltage",
+                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
+                    "ex:maximumOperatingTemperature",
+                    "ex:maximumOperatingHumidity",
+                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity",
+                    "ex:mimimalOperatingInputVoltage"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testRequiredTime>": {
+                  "nodes": [
+                    "ex:minimumOperatingHumidity",
+                    "ex:DHT22_4578_minimumMeasureableRelativeHumidity",
                     "ex:observation_1087",
-                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity"
+                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
+                    "ex:DHT22_4578_minimumMeasureableTemperature",
+                    "ex:DHT22_4578_TemperatureMeasurementFrequency",
+                    "ex:DHT22_4578_maximumMeasureableTemperature",
+                    "ex:maximumOperatingInputVoltage",
+                    "ex:DHT22_4578_RelativeHumidityFrequency",
+                    "ex:minimumOperatingTemperature",
+                    "ex:nominalOperatingInputVoltage",
+                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
+                    "ex:maximumOperatingTemperature",
+                    "ex:maximumOperatingHumidity",
+                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity",
+                    "ex:mimimalOperatingInputVoltage"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>": {
+                  "nodes": [
+                    "ex:DHT22_4578_HumiditySensorNormalOperatingConditions",
+                    "ex:DHT22_4578_TemperatureSensorCapabilities",
+                    "ex:DHT22_4578_TemperatureSensorNormalOperatingConditions",
+                    "ex:DHT22_4578_HumiditySensorCapabilities"
+                  ]
+                },
+                "<https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>": {
+                  "nodes": [
+                    "ex:mimimalOperatingInputVoltage/sosa:hasSimpleResult",
+                    "ex:maximumOperatingInputVoltage/sosa:hasSimpleResult",
+                    "ex:nominalOperatingInputVoltage/sosa:hasSimpleResult",
+                    "ex:minimumOperatingTemperature/sosa:hasSimpleResult"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:minimumOperatingTemperature/sosa:hasSimpleResult,ex:mimimalOperatingInputVoltage/sosa:hasSimpleResult,ex:maximumOperatingInputVoltage/sosa:hasSimpleResult,ex:nominalOperatingInputVoltage/sosa:hasSimpleResult\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:DHT22_4578_minimumMeasureableTemperature,ex:maximumOperatingHumidity,ex:mimimalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:minimumOperatingTemperature,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingHumidity,ex:nominalOperatingInputVoltage,ex:maximumOperatingTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:observation_1087,ex:DHT22_4578_maximumMeasureableRelativeHumidity\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:DHT22_4578_minimumMeasureableTemperature,ex:maximumOperatingHumidity,ex:mimimalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:minimumOperatingTemperature,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingHumidity,ex:nominalOperatingInputVoltage,ex:maximumOperatingTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:observation_1087,ex:DHT22_4578_maximumMeasureableRelativeHumidity\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:DHT22_4578_TemperatureSensorCapabilities,ex:DHT22_4578_HumiditySensorCapabilities,ex:DHT22_4578_HumiditySensorNormalOperatingConditions,ex:DHT22_4578_TemperatureSensorNormalOperatingConditions\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:DHT22_4578_TemperatureSensorCapabilities,ex:DHT22_4578_HumiditySensorCapabilities,ex:DHT22_4578_HumiditySensorNormalOperatingConditions,ex:DHT22_4578_TemperatureSensorNormalOperatingConditions\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:DHT22_4578_minimumMeasureableTemperature,ex:maximumOperatingHumidity,ex:mimimalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:minimumOperatingTemperature,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingHumidity,ex:nominalOperatingInputVoltage,ex:maximumOperatingTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:observation_1087,ex:DHT22_4578_maximumMeasureableRelativeHumidity\n"
+              "message": "Focus nodes for _sources/properties/execution/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:minimumOperatingHumidity,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:observation_1087,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:DHT22_4578_minimumMeasureableTemperature,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingTemperature,ex:nominalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:maximumOperatingTemperature,ex:maximumOperatingHumidity,ex:DHT22_4578_maximumMeasureableRelativeHumidity,ex:mimimalOperatingInputVoltage\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: ex:DHT22_4578_HumiditySensorNormalOperatingConditions,ex:DHT22_4578_TemperatureSensorCapabilities,ex:DHT22_4578_TemperatureSensorNormalOperatingConditions,ex:DHT22_4578_HumiditySensorCapabilities\n - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:minimumOperatingHumidity,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:observation_1087,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:DHT22_4578_minimumMeasureableTemperature,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingTemperature,ex:nominalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:maximumOperatingTemperature,ex:maximumOperatingHumidity,ex:DHT22_4578_maximumMeasureableRelativeHumidity,ex:mimimalOperatingInputVoltage\n - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:minimumOperatingHumidity,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:observation_1087,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:DHT22_4578_minimumMeasureableTemperature,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingTemperature,ex:nominalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:maximumOperatingTemperature,ex:maximumOperatingHumidity,ex:DHT22_4578_maximumMeasureableRelativeHumidity,ex:mimimalOperatingInputVoltage\n - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: ex:DHT22_4578_HumiditySensorNormalOperatingConditions,ex:DHT22_4578_TemperatureSensorCapabilities,ex:DHT22_4578_TemperatureSensorNormalOperatingConditions,ex:DHT22_4578_HumiditySensorCapabilities\n - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: ex:mimimalOperatingInputVoltage/sosa:hasSimpleResult,ex:maximumOperatingInputVoltage/sosa:hasSimpleResult,ex:nominalOperatingInputVoltage/sosa:hasSimpleResult,ex:minimumOperatingTemperature/sosa:hasSimpleResult\n"
             },
             {
               "op": "shacl-report",
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "graph": "@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms true .\n\n",
               "isError": false,
-              "message": "Validation result for _sources/properties/observation/shapes.shacl:\n  Validation Report\n  Conforms: True\n  "
+              "message": "Validation result for _sources/properties/observation/shapes.shacl: no results"
             },
             {
               "shaclFile": "_sources/properties/observation/shapes.shacl",
               "focusNodes": {
+                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
+                  "nodes": [
+                    "ex:minimumOperatingHumidity",
+                    "ex:DHT22_4578_minimumMeasureableRelativeHumidity",
+                    "ex:observation_1087",
+                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
+                    "ex:DHT22_4578_minimumMeasureableTemperature",
+                    "ex:DHT22_4578_TemperatureMeasurementFrequency",
+                    "ex:DHT22_4578_maximumMeasureableTemperature",
+                    "ex:maximumOperatingInputVoltage",
+                    "ex:DHT22_4578_RelativeHumidityFrequency",
+                    "ex:minimumOperatingTemperature",
+                    "ex:nominalOperatingInputVoltage",
+                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
+                    "ex:maximumOperatingTemperature",
+                    "ex:maximumOperatingHumidity",
+                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity",
+                    "ex:mimimalOperatingInputVoltage"
+                  ]
+                },
                 "<https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>": {
                   "nodes": [
-                    "ex:DHT22_4578_HumiditySensorCapabilities",
-                    "ex:DHT22_4578_TemperatureSensorCapabilities",
+                    "ex:DHT22_4578_TemperatureSensorNormalOperatingConditions",
                     "ex:DHT22_4578_HumiditySensorNormalOperatingConditions",
-                    "ex:DHT22_4578_TemperatureSensorNormalOperatingConditions"
+                    "ex:DHT22_4578_TemperatureSensorCapabilities",
+                    "ex:DHT22_4578_HumiditySensorCapabilities"
                   ]
                 },
                 "<https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>": {
                   "nodes": []
-                },
-                "<https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>": {
-                  "nodes": [
-                    "ex:DHT22_4578_minimumMeasureableTemperature",
-                    "ex:maximumOperatingHumidity",
-                    "ex:mimimalOperatingInputVoltage",
-                    "ex:DHT22_4578_TemperatureMeasurementAccuracy",
-                    "ex:minimumOperatingTemperature",
-                    "ex:DHT22_4578_RelativeHumidityFrequency",
-                    "ex:minimumOperatingHumidity",
-                    "ex:nominalOperatingInputVoltage",
-                    "ex:maximumOperatingTemperature",
-                    "ex:maximumOperatingInputVoltage",
-                    "ex:DHT22_4578_minimumMeasureableRelativeHumidity",
-                    "ex:DHT22_4578_TemperatureMeasurementSensitivity",
-                    "ex:DHT22_4578_TemperatureMeasurementFrequency",
-                    "ex:DHT22_4578_maximumMeasureableTemperature",
-                    "ex:observation_1087",
-                    "ex:DHT22_4578_maximumMeasureableRelativeHumidity"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:DHT22_4578_HumiditySensorCapabilities,ex:DHT22_4578_TemperatureSensorCapabilities,ex:DHT22_4578_HumiditySensorNormalOperatingConditions,ex:DHT22_4578_TemperatureSensorNormalOperatingConditions\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:DHT22_4578_minimumMeasureableTemperature,ex:maximumOperatingHumidity,ex:mimimalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:minimumOperatingTemperature,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingHumidity,ex:nominalOperatingInputVoltage,ex:maximumOperatingTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:observation_1087,ex:DHT22_4578_maximumMeasureableRelativeHumidity\n"
+              "message": "Focus nodes for _sources/properties/observation/shapes.shacl:\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:minimumOperatingHumidity,ex:DHT22_4578_minimumMeasureableRelativeHumidity,ex:observation_1087,ex:DHT22_4578_TemperatureMeasurementAccuracy,ex:DHT22_4578_minimumMeasureableTemperature,ex:DHT22_4578_TemperatureMeasurementFrequency,ex:DHT22_4578_maximumMeasureableTemperature,ex:maximumOperatingInputVoltage,ex:DHT22_4578_RelativeHumidityFrequency,ex:minimumOperatingTemperature,ex:nominalOperatingInputVoltage,ex:DHT22_4578_TemperatureMeasurementSensitivity,ex:maximumOperatingTemperature,ex:maximumOperatingHumidity,ex:DHT22_4578_maximumMeasureableRelativeHumidity,ex:mimimalOperatingInputVoltage\n - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: ex:DHT22_4578_TemperatureSensorNormalOperatingConditions,ex:DHT22_4578_HumiditySensorNormalOperatingConditions,ex:DHT22_4578_TemperatureSensorCapabilities,ex:DHT22_4578_HumiditySensorCapabilities\n - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*\n"
             }
           ]
         }
@@ -1917,6 +1931,7 @@
     }
   ],
   "globalErrors": {},
+  "hasWarnings": false,
   "counts": {
     "total": 14,
     "passed": 14,

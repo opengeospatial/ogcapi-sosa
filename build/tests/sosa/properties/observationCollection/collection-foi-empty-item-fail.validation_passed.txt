@@ -1,5 +1,5 @@
 Validation report for ogc.sosa.properties.observationCollection - ObservationCollection Properties
-Generated 2026-10-28T05:48:12.453106+00:00
+Generated 2026-11-30T11:28:49.226934+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -14,36 +14,30 @@ Output Turtle collection-foi-empty-item-fail.ttl created
 === JSON Schema ===
 
 ** Validation error **
-ValidationError: {} does not have enough properties
+ValidationError: {} should be non-empty
 
 Failed validating 'minProperties' in schema[1]:
-    {'minProperties': 1, 'type': 'object'}
+    {'type': 'object', 'minProperties': 1}
 
 On instance:
     {}
 === End JSON Schema ===
 
 === SHACL ===
-Validation result for _sources/properties/execution/shapes.shacl:
-  Validation Report
-  Conforms: True
-  
+Validation result for _sources/properties/execution/shapes.shacl: no results
 Focus nodes for _sources/properties/execution/shapes.shacl:
+ - Shape <https://www.ogc.org/rules/sosa/#testResult>: _:N3001a7b7ec724593b46d5e53f9ed0a1f
+ - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: _:Nfab3538c22654e9db525d58881be65b4
+ - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: _:N3001a7b7ec724593b46d5e53f9ed0a1f
+ - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: _:N3001a7b7ec724593b46d5e53f9ed0a1f
+ - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: _:Nfab3538c22654e9db525d58881be65b4
  - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: 24.1
- - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: _:Nbd3f1fd392494a7f8be9f5f0a1781040
- - Shape <https://www.ogc.org/rules/sosa/#testResult>: _:Nbd3f1fd392494a7f8be9f5f0a1781040
- - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: _:N3f79cc6af5044691ae2439ee8d2e1ecf
- - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: _:N3f79cc6af5044691ae2439ee8d2e1ecf
- - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: _:Nbd3f1fd392494a7f8be9f5f0a1781040
 
-Validation result for _sources/properties/observation/shapes.shacl:
-  Validation Report
-  Conforms: True
-  
+Validation result for _sources/properties/observation/shapes.shacl: no results
 Focus nodes for _sources/properties/observation/shapes.shacl:
+ - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: _:N3001a7b7ec724593b46d5e53f9ed0a1f
  - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: *none*
  - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: _:Nbd3f1fd392494a7f8be9f5f0a1781040
 
 === End SHACL ===
 

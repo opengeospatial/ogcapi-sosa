@@ -1,23 +1,27 @@
 @prefix ex: <https://example.org/data/> .
 @prefix iop: <https://w3id.org/iadopt/ont/> .
 @prefix qk: <http://qudt.org/vocab/quantitykind/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix sosa: <http://www.w3.org/ns/sosa/> .
 
-ex:SickChildTemperature a sosa:Property,
-        iop:Variable ;
+ex:SickChildTemperature
+    a iop:Variable, sosa:Property;
     rdfs:label "Temperature of sick child" ;
-    rdfs:comment "Temperature of the body of a sick child" ;
-    iop:hasConstraint [ a <http://semanticscience.org/resource/SIO_000954>,
-                iop:Constraint ;
-            rdfs:label "state: sick" ;
-            iop:constrains <http://hadatac.org/ont/chear#Child> ] ;
+    rdfs:comment """Temperature of the body of a sick child""" ;
     iop:hasObjectOfInterest <http://hadatac.org/ont/chear#Child> ;
-    iop:hasProperty qk:Temperature .
-
+    iop:hasProperty qk:Temperature ;
+    iop:hasConstraint 
+        [ a iop:Constraint, <http://semanticscience.org/resource/SIO_000954> ;
+             rdfs:label "state: sick" ;
+             iop:constrains <http://hadatac.org/ont/chear#Child> ;
+        ] 
+.
+<http://hadatac.org/ont/chear#Child>
+    a iop:Entity ;
+    rdfs:label "child" 
+.
 qk:Temperature a iop:Property ;
-    rdfs:label "temperature" .
-
-<http://hadatac.org/ont/chear#Child> a iop:Entity ;
-    rdfs:label "child" .
-
+    rdfs:label "temperature" 
+.

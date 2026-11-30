@@ -1,20 +1,38 @@
 @prefix ex: <https://example.org/data/> .
-@prefix qk: <http://qudt.org/vocab/quantitykind/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sosa: <http://www.w3.org/ns/sosa/> .
 
-ex:ObsColpH a sosa:ObservationCollection ;
+ex:ObsColMCNSF a sosa:ObservationCollection ;
     sosa:hasFeatureOfInterest ex:SC-LaJ2 ;
     sosa:hasUltimateFeatureOfInterest ex:Loire_River ;
-    sosa:observedProperty qk:PH ;
-    sosa:usedProcedure ex:pH-A56 .
+    sosa:observedProperty ex:Mass-Concentration-Of-Nitrate-In-Surface-Water ;
+    sosa:usedProcedure ex:Mass-Conc-Nitrate-Surface-Water_A257 .
 
-qk:PH a sosa:Property .
+<https://data.geoscience.fr/ncl/ObjParSubs/3196> a iop:Entity ;
+    rdfs:label "nitrate" .
+
+<https://data.geoscience.fr/ncl/ObsProp/631> a iop:Property ;
+    rdfs:label "Mass concentration" .
+
+<https://data.geoscience.fr/ncl/TyFeaTy/3> a iop:Entity ;
+    rdfs:label "Surface water" .
 
 ex:Loire_River a sosa:FeatureOfInterest .
 
+ex:Mass-Conc-Nitrate-Surface-Water_A257 a sosa:ObservingProcedure .
+
+ex:Mass-Concentration-Of-Nitrate-In-Surface-Water a sosa:Property,
+        <https://data.geoscience.fr/ncl/ObsProp/632>,
+        iop:Variable ;
+    rdfs:label "Mass concentration of Nitrate in Surface water" ;
+    rdfs:comment "Mass concentration of Nitrate in Surface water, measured in mg/l." ;
+    iop:hasObjectOfInterest [ a iop:AsymmetricSystem,
+                iop:Entity ;
+            iop:hasDenominator <https://data.geoscience.fr/ncl/TyFeaTy/3> ;
+            iop:hasNumerator <https://data.geoscience.fr/ncl/ObjParSubs/3196> ] ;
+    iop:hasProperty <https://data.geoscience.fr/ncl/ObsProp/631> .
+
 ex:SC-LaJ2 a sosa:SampleCollection ;
     rdfs:comment "described above" .
-
-ex:pH-A56 a sosa:ObservingProcedure .
 

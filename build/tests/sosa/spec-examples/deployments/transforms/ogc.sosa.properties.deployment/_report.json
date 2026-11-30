@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.sosa.properties.deployment - Deployment Properties",
   "bblockName": "Deployment Properties",
   "bblockId": "ogc.sosa.properties.deployment",
-  "generated": "2026-10-28T05:48:59.203820+00:00",
+  "generated": "2026-11-30T11:29:21.533638+00:00",
   "result": false,
   "items": [
     {
@@ -15,6 +15,7 @@
         "transformId": "ttl-to-jsonld"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -69,6 +70,7 @@
         "transformId": "ttl-to-jsonld"
       },
       "result": false,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -107,9 +109,9 @@
               "op": "validation",
               "result": false,
               "exception": "ValidationError",
-              "errorMessage": "[{'id': 'ex:Room145_east', 'featureType': ['Sample', 'FeatureOfInterest', 'Platform'], 'rdfs:comment': {'@language': 'en', '@value': 'This wall hosts PCB Board 1 with DHT22 temperature and humidity sensor #4578.'}, 'rdfs:label': {'@language': 'en', '@value': 'East wall of room #145.'}, 'hosts': [{'id': 'ex:PCBBoard1', 'featureType': ['System', 'Platform'], 'rdfs:comment': {'@language': 'en', '@value': 'PCB Board 1 hosts DHT22 temperature and humidity sensor #4578 permanently, one can say it has it as one of its subsystems.'}, 'rdfs:label': {'@language': 'en', '@value': 'PCB Board 1'}, 'hasSubSystem': [{'id': 'ex:DHT22_4578', 'featureType': 'System', 'rdfs:label': {'@language': 'en', '@value': 'DHT22 sensor #4578'}, 'isHostedBy': 'ex:PCBBoard1'}], 'hosts': ['ex:DHT22_4578']}]}, {'id': 'ex:Room145_south', 'featureType': ['Sample', 'FeatureOfInterest', 'Platform'], 'rdfs:comment': {'@language': 'en', '@value': 'This wall hosts PCB Board 2 with DHT22 temperature and humidity sensor #4579.'}, 'rdfs:label': {'@language': 'en', '@value': 'South wall of room #145.'}, 'hosts': [{'id': 'ex:PCBBoard2', 'featureType': ['System', 'Platform'], 'rdfs:comment': {'@language': 'en', '@value': 'PCB Board 2 hosts DHT22 temperature and humidity sensor #4579 permanently, one can say it has it as one of its subsystems.'}, 'rdfs:label': {'@language': 'en', '@value': 'PCB Board 2'}, 'hasSubSystem': [{'id': 'ex:DHT22_4579', 'featureType': 'System', 'rdfs:label': {'@language': 'en', '@value': 'DHT22 sensor #4579.'}, 'isHostedBy': 'ex:PCBBoard2'}], 'hosts': ['ex:DHT22_4579']}]}] is not of type 'object', 'string'",
+              "errorMessage": "['ex:PCBBoard1', 'ex:PCBBoard2'] is not of type 'object', 'string'",
               "isError": true,
-              "message": "ValidationError: [{'id': 'ex:Room145_east', 'featureType': ['Sample', 'FeatureOfInterest', 'Platform'], 'rdfs:comment': {'@language': 'en', '@value': 'This wall hosts PCB Board 1 with DHT22 temperature and humidity sensor #4578.'}, 'rdfs:label': {'@language': 'en', '@value': 'East wall of room #145.'}, 'hosts': [{'id': 'ex:PCBBoard1', 'featureType': ['System', 'Platform'], 'rdfs:comment': {'@language': 'en', '@value': 'PCB Board 1 hosts DHT22 temperature and humidity sensor #4578 permanently, one can say it has it as one of its subsystems.'}, 'rdfs:label': {'@language': 'en', '@value': 'PCB Board 1'}, 'hasSubSystem': [{'id': 'ex:DHT22_4578', 'featureType': 'System', 'rdfs:label': {'@language': 'en', '@value': 'DHT22 sensor #4578'}, 'isHostedBy': 'ex:PCBBoard1'}], 'hosts': ['ex:DHT22_4578']}]}, {'id': 'ex:Room145_south', 'featureType': ['Sample', 'FeatureOfInterest', 'Platform'], 'rdfs:comment': {'@language': 'en', '@value': 'This wall hosts PCB Board 2 with DHT22 temperature and humidity sensor #4579.'}, 'rdfs:label': {'@language': 'en', '@value': 'South wall of room #145.'}, 'hosts': [{'id': 'ex:PCBBoard2', 'featureType': ['System', 'Platform'], 'rdfs:comment': {'@language': 'en', '@value': 'PCB Board 2 hosts DHT22 temperature and humidity sensor #4579 permanently, one can say it has it as one of its subsystems.'}, 'rdfs:label': {'@language': 'en', '@value': 'PCB Board 2'}, 'hasSubSystem': [{'id': 'ex:DHT22_4579', 'featureType': 'System', 'rdfs:label': {'@language': 'en', '@value': 'DHT22 sensor #4579.'}, 'isHostedBy': 'ex:PCBBoard2'}], 'hosts': ['ex:DHT22_4579']}]}] is not of type 'object', 'string'\n\nFailed validating 'type' in schema['properties']['deployedOnPlatform']:\n    {'type': ['object', 'string'],\n     'x-jsonld-id': 'http://www.w3.org/ns/sosa/deployedOnPlatform',\n     'x-jsonld-type': '@id'}\n\nOn instance['deployedOnPlatform']:\n    [{'featureType': ['Sample', 'FeatureOfInterest', 'Platform'],\n      'hosts': [{'featureType': ['System', 'Platform'],\n                 'hasSubSystem': [{'featureType': 'System',\n                                   'id': 'ex:DHT22_4578',\n                                   'isHostedBy': 'ex:PCBBoard1',\n                                   'rdfs:label': {'@language': 'en',\n                                                  '@value': 'DHT22 sensor '\n                                                            '#4578'}}],\n                 'hosts': ['ex:DHT22_4578'],\n                 'id': 'ex:PCBBoard1',\n                 'rdfs:comment': {'@language': 'en',\n                                  '@value': 'PCB Board 1 hosts DHT22 '\n                                            'temperature and humidity '\n                                            'sensor #4578 permanently, one '\n                                            'can say it has it as one of '\n                                            'its subsystems.'},\n                 'rdfs:label': {'@language': 'en',\n                                '@value': 'PCB Board 1'}}],\n      'id': 'ex:Room145_east',\n      'rdfs:comment': {'@language': 'en',\n                       '@value': 'This wall hosts PCB Board 1 with DHT22 '\n                                 'temperature and humidity sensor #4578.'},\n      'rdfs:label': {'@language': 'en',\n                     '@value': 'East wall of room #145.'}},\n     {'featureType': ['Sample', 'FeatureOfInterest', 'Platform'],\n      'hosts': [{'featureType': ['System', 'Platform'],\n                 'hasSubSystem': [{'featureType': 'System',\n                                   'id': 'ex:DHT22_4579',\n                                   'isHostedBy': 'ex:PCBBoard2',\n                                   'rdfs:label': {'@language': 'en',\n                                                  '@value': 'DHT22 sensor '\n                                                            '#4579.'}}],\n                 'hosts': ['ex:DHT22_4579'],\n                 'id': 'ex:PCBBoard2',\n                 'rdfs:comment': {'@language': 'en',\n                                  '@value': 'PCB Board 2 hosts DHT22 '\n                                            'temperature and humidity '\n                                            'sensor #4579 permanently, one '\n                                            'can say it has it as one of '\n                                            'its subsystems.'},\n                 'rdfs:label': {'@language': 'en',\n                                '@value': 'PCB Board 2'}}],\n      'id': 'ex:Room145_south',\n      'rdfs:comment': {'@language': 'en',\n                       '@value': 'This wall hosts PCB Board 2 with DHT22 '\n                                 'temperature and humidity sensor #4579.'},\n      'rdfs:label': {'@language': 'en',\n                     '@value': 'South wall of room #145.'}}]"
+              "message": "ValidationError: ['ex:PCBBoard1', 'ex:PCBBoard2'] is not of type 'object', 'string'\n\nFailed validating 'type' in schema['properties']['deployedSystem']:\n    {'type': ['object', 'string'],\n     'x-jsonld-id': 'http://www.w3.org/ns/sosa/deployedSystem',\n     'x-jsonld-type': '@id'}\n\nOn instance['deployedSystem']:\n    ['ex:PCBBoard1', 'ex:PCBBoard2']"
             }
           ]
         }
@@ -125,6 +127,7 @@
         "transformId": "ttl-to-jsonld"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -171,6 +174,7 @@
     }
   ],
   "globalErrors": {},
+  "hasWarnings": false,
   "counts": {
     "total": 3,
     "passed": 2,

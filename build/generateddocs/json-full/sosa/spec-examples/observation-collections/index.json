@@ -9,7 +9,7 @@
   "itemClass": "schema",
   "register": "ogc-building-block-register",
   "version": "1.0",
-  "dateOfLastChange": "2026-10-28",
+  "dateOfLastChange": "2026-10-21",
   "sources": [
     {
       "title": "Semantic Sensor Network Ontology",
@@ -530,7 +530,7 @@
           "transformResults": {
             "ttl-to-jsonld": {
               "success": true,
-              "sizeBytes": 786,
+              "sizeBytes": 1736,
               "url": "https://opengeospatial.github.io/ogcapi-sosa/build/tests/sosa/spec-examples/observation-collections/transforms/PlannedObservationCollection.ttl-to-jsonld.json",
               "profilesValidation": {
                 "ogc.sosa.properties.observationCollection": {
@@ -544,8 +544,8 @@
               }
             }
           },
-          "sizeBytes": 680,
-          "code": "@prefix ex: <https://example.org/data/> .\n@prefix qk: <http://qudt.org/vocab/quantitykind/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.\n@prefix sosa: <http://www.w3.org/ns/sosa/> .\n\nex:ObsColpH a sosa:ObservationCollection ;\n    sosa:hasUltimateFeatureOfInterest ex:Loire_River ; \n    sosa:observedProperty qk:PH ;\n    sosa:usedProcedure ex:pH-A56 ;\n    sosa:hasFeatureOfInterest ex:SC-LaJ2 ;\n.\nex:Loire_River\n    a sosa:FeatureOfInterest ;  \n.\nqk:PH \n    a sosa:Property ;\n. \nex:pH-A56 \n    a sosa:ObservingProcedure ;\n.\nex:SC-LaJ2 \n    a sosa:SampleCollection ;\n    rdfs:comment \"described above\" ;    \n."
+          "sizeBytes": 1708,
+          "code": "@prefix ex: <https://example.org/data/> .\r\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\r\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.\r\n@prefix sosa: <http://www.w3.org/ns/sosa/> .\r\n@prefix iop: <https://w3id.org/iadopt/ont/> .\r\n@prefix uom: <http://www.ontology-of-units-of-measure.org/resource/om-2/> .\r\n\r\nex:ObsColMCNSF a sosa:ObservationCollection ;\r\n    sosa:hasUltimateFeatureOfInterest ex:Loire_River ;\r\n    sosa:observedProperty ex:Mass-Concentration-Of-Nitrate-In-Surface-Water ;\r\n    sosa:usedProcedure ex:Mass-Conc-Nitrate-Surface-Water_A257 ;\r\n    sosa:hasFeatureOfInterest ex:SC-LaJ2 ;\r\n.\r\nex:Loire_River a sosa:FeatureOfInterest ;\r\n.\r\nex:Mass-Concentration-Of-Nitrate-In-Surface-Water\r\n\ta\tsosa:Property,\r\n\t\tiop:Variable,\r\n\t\t<https://data.geoscience.fr/ncl/ObsProp/632> ;\r\n    rdfs:label \"Mass concentration of Nitrate in Surface water\" ;\r\n    rdfs:comment \"Mass concentration of Nitrate in Surface water, measured in mg/l.\" ;\r\n    iop:hasObjectOfInterest _:b0 ;\r\n    iop:hasProperty <https://data.geoscience.fr/ncl/ObsProp/631>\r\n.\r\nex:Mass-Conc-Nitrate-Surface-Water_A257 a sosa:ObservingProcedure ;\r\n.\r\nex:SC-LaJ2 a sosa:SampleCollection ;\r\n    rdfs:comment \"described above\" ;\r\n.\r\n_:b0 a iop:Entity , iop:AsymmetricSystem ;\r\n    iop:hasDenominator <https://data.geoscience.fr/ncl/TyFeaTy/3> ;\r\n    iop:hasNumerator   <https://data.geoscience.fr/ncl/ObjParSubs/3196> ;\r\n.\r\n<https://data.geoscience.fr/ncl/ObsProp/631> a iop:Property ;\r\n    rdfs:label \"Mass concentration\" ;\r\n.\r\n<https://data.geoscience.fr/ncl/TyFeaTy/3> a iop:Entity ;\r\n    rdfs:label \"Surface water\" ;\r\n.\r\n<https://data.geoscience.fr/ncl/ObjParSubs/3196> a iop:Entity ;\r\n    rdfs:label \"nitrate\" ;\r\n."
         }
       ],
       "prefixes": {
@@ -964,7 +964,7 @@
     "unit": "http://qudt.org/vocab/unit/",
     "xsd": "http://www.w3.org/2001/XMLSchema#"
   },
-  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ndescription: SOSA specification examples conforming to ogc.sosa.properties.observationCollection\n$ref: https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observationCollection/schema.yaml\nx-bblocks-metadata:\n  itemIdentifier: ogc.sosa.spec-examples.observation-collections\n  register: https://opengeospatial.github.io/ogcapi-sosa/build/register.json\n  version: '1.0'\n  dateOfLastChange: '2026-10-28'\n",
+  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ndescription: SOSA specification examples conforming to ogc.sosa.properties.observationCollection\n$ref: https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observationCollection/schema.yaml\nx-bblocks-metadata:\n  itemIdentifier: ogc.sosa.spec-examples.observation-collections\n  register: https://opengeospatial.github.io/ogcapi-sosa/build/register.json\n  version: '1.0'\n  dateOfLastChange: '2026-10-21'\n",
   "gitRepository": "https://github.com/opengeospatial/ogcapi-sosa",
   "gitPath": "_sources/spec-examples/observation-collections"
 }

@@ -1,8 +1,8 @@
 Validation report for ogc.sosa.spec-examples.observations - SOSA specification examples: Observations
-Generated 2026-10-28T05:48:23.322398+00:00
+Generated 2026-11-30T11:28:59.031405+00:00
 === Files ===
 Using https://w3c.github.io/sdw-sosa-ssn/ssn/rdf/examples/battery-lifetime.ttl from examples
-Output Turtle battery-lifetime.ttl created
+Output Turtle battery-lifetime.ttl kept as provided
 === End Files ===
 
 === Turtle ===
@@ -12,26 +12,20 @@ Prefixes are defined for cdt, equipment, ex, geo, gr, gs1, om, owl, prov, qk, qu
 === SHACL ===
 Using snippet SHACL closures:
  - ../closures/battery-lifetime.ttl
-Validation result for _sources/properties/observation/shapes.shacl:
-  Validation Report
-  Conforms: True
-  
+Validation result for _sources/properties/observation/shapes.shacl: no results
 Focus nodes for _sources/properties/observation/shapes.shacl:
+ - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:nominalLifetime
  - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: *none*
  - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: ex:nominalLifetime
 
-Validation result for _sources/properties/execution/shapes.shacl:
-  Validation Report
-  Conforms: True
-  
+Validation result for _sources/properties/execution/shapes.shacl: no results
 Focus nodes for _sources/properties/execution/shapes.shacl:
- - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:nominalLifetime
  - Shape <https://www.ogc.org/rules/sosa/#testResult>: ex:nominalLifetime
- - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
  - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: *none*
  - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: ex:nominalLifetime
+ - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: ex:nominalLifetime
+ - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
+ - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: *none*
 
 === End SHACL ===
 

@@ -1,32 +1,37 @@
-@prefix et: <http://vocabs.lter-europe.net/EnvThes/> .
-@prefix ex: <http://example.org/> .
-@prefix iop: <https://w3id.org/iadopt/ont/> .
-@prefix qk: <http://qudt.org/vocab/quantitykind/> .
-@prefix qudt: <http://qudt.org/schema/qudt/> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix sosa1: <https://www.w3.org/TR/vocab-ssn/> .
-@prefix unit: <http://qudt.org/vocab/unit/> .
-@prefix uom: <http://www.ontology-of-units-of-measure.org/resource/om-2/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ex:   <http://example.org/>.
+@prefix sosa: <https://www.w3.org/TR/vocab-ssn/>.
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#>.
+@prefix qudt: <http://qudt.org/schema/qudt/>.
+@prefix unit: <http://qudt.org/vocab/unit/>.
+@prefix iop:  <https://w3id.org/iadopt/ont/>.
+@prefix uom: <http://www.ontology-of-units-of-measure.org/resource/om-2/>.
+@prefix qk: <http://qudt.org/vocab/quantitykind/>.
+@prefix et: <http://vocabs.lter-europe.net/EnvThes/>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
 
-ex:SensorCapabilityObservation a sosa1:Observation ;
-    sosa1:hasFeatureOfInterest ex:Sensor ;
-    sosa1:hasResult [ qudt:hasUnit unit:DEG_C ;
-            qudt:value -40.0 ] ;
-    sosa1:observedProperty ex:SensorMinimumLimit .
 
-ex:SensorMinimumLimit a iop:Variable,
-        sosa1:Property ;
-    iop:hasObjectOfInterest et:23 ;
-    iop:hasProperty qk:ThermodynamicTemperature ;
-    iop:hasStatisticalModifier uom:minimum .
-
-qk:ThermodynamicTemperature a iop:Property ;
-    rdfs:label "thermodynamic temperature" .
-
-et:23 a iop:Entity ;
-    rdfs:label "air" .
-
-uom:minimum a iop:StatisticalModifier ;
-    rdfs:label "minimum" .
-
+ex:SensorCapabilityObservation a sosa:Observation ;
+  sosa:hasFeatureOfInterest ex:Sensor ;
+  sosa:observedProperty ex:SensorMinimumLimit;
+  sosa:hasResult [ 
+    qudt:value -40.0 ;
+    qudt:hasUnit unit:DEG_C ;
+  ] ;
+.
+ex:SensorMinimumLimit a iop:Variable, sosa:Property;
+  iop:hasStatisticalModifier uom:minimum ;
+  iop:hasObjectOfInterest et:23 ;
+  iop:hasProperty qk:ThermodynamicTemperature ;
+.
+qk:ThermodynamicTemperature
+    a iop:Property ;
+    rdfs:label "thermodynamic temperature" 
+.		
+et:23
+    a iop:Entity ;
+    rdfs:label "air" 
+.
+uom:minimum
+    a iop:StatisticalModifier ;
+    rdfs:label "minimum" 
+.

@@ -23,12 +23,12 @@
     rdfs:label "Sensor, Observation, Sample, and Actuator (SOSA)" ;
     dct:abstract "The SOSA (Sensor, Observation, Sample, and Actuator) ontology  is a realisation of the Observations, Measurements and Sampling (OMS) Conceptual model. See the `oms-alignment` building block for the class-by-class mapping to ISO 19156:2023."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/index.json> ],
         [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/index.md> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/index.json> ] ;
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa> ] ;
     dct:hasVersion "1.0" ;
     dct:modified "2026-10-28"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
@@ -50,14 +50,14 @@
     rdfs:label "ActuationCollection Feature" ;
     dct:abstract "OMS alignment: `sosa:ActuationCollection` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart, since actuation is outside the scope of O&M/OMS, which standardizes observation and sampling only; see the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines the set of a GeoJSON FeatureCollection containing a SOSA ActuationCollection - a collection of one or more Actuations, whose members share a common value for one or more properties."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/actuationCollection/index.json> ],
-        [ dct:format "text/html" ;
+    dct:description [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.actuationCollection> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/actuationCollection/index.md> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/actuationCollection/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/actuationCollection/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:ActuationCollection ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -68,16 +68,10 @@
         "o&m",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
-            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.geo.features.featureCollection> ;
-            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl> ;
-            prof:hasRole role:validation ],
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/actuationCollection/schema.json> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/actuationCollection/schema.yaml> ;
@@ -86,10 +80,16 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/actuationCollection/context.jsonld> ;
             prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/actuationCollection/schema.json> ;
-            prof:hasRole role:schema ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.geo.features.featureCollection> ;
+            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl> ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
+            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
+            prof:hasRole role:validation ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
@@ -99,6 +99,7 @@
     bblocks:dependsOn <bblocks://ogc.geo.json-fg.feature-lenient>,
         <bblocks://ogc.geo.json-fg.featureCollection-lenient>,
         <bblocks://ogc.sosa.features.actuation>,
+        <bblocks://ogc.sosa.features.executionCollection>,
         <bblocks://ogc.sosa.properties.actuationCollection> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -111,14 +112,14 @@
     rdfs:label "Actuator Feature" ;
     dct:abstract "OMS alignment: `sosa:Actuator` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart, since actuation is outside the scope of O&M/OMS, which standardizes observation and sampling only; see the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines a GeoJSON feature for a SOSA Actuator - a System that is used by, or implements, an Actuating Procedure that changes the state of the world. Uses the properties defined in the Actuator Properties schema."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/actuator/index.md> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.actuator> ],
         [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/actuator/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.actuator> ] ;
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/actuator/index.md> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Actuator ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -160,14 +161,14 @@
     rdfs:label "Deployment Feature" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `obs-cpt/Deployment` requirement class for `sosa:Deployment`. This building block defines a GeoJSON feature containing a SOSA Deployment, using the properties defined in the Deployment Properties schema."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
+    dct:description [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/deployment/index.md> ],
+        [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.deployment> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/deployment/index.json> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/deployment/index.md> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/deployment/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Deployment ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -178,14 +179,14 @@
         "o&m",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/deployment/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/deployment/context.jsonld> ;
             prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/deployment/schema.yaml> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
@@ -215,7 +216,7 @@
         [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.observationCollection> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn-ext/>,
         <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -226,27 +227,18 @@
         "observations",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observationCollection/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observationCollection/schema.yaml> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observationCollection/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.sosa.properties.observation> ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
+            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
+            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
             prof:hasRole role:validation ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observationCollection/schema.json> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observationCollection/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
@@ -255,8 +247,17 @@
             prof:hasRole role:validation ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
-            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
+            rdfs:seeAlso <bblocks://ogc.sosa.properties.observation> ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl> ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observationCollection/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
             prof:hasRole role:validation ] ;
     prof:isProfileOf <bblocks://ogc.sosa.features.executionCollection> ;
     bblocks:dependsOn <bblocks://ogc.geo.json-fg.feature-lenient>,
@@ -281,7 +282,7 @@
         [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/platform/index.md> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Platform ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -292,7 +293,11 @@
         "platform",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo shacl: ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/platform/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
             prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
@@ -301,10 +306,6 @@
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/platform/schema.json> ;
             prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/platform/context.jsonld> ;
-            prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/platform/schema.yaml> ;
@@ -330,7 +331,7 @@
         [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/sampleCollection/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:SampleCollection ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -341,28 +342,28 @@
         "sample",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.geo.features.featureCollection> ;
-            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampleCollection/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampleCollection/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampleCollection/schema.yaml> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampleCollection/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
             prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
-            prof:hasRole role:validation ] ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.geo.features.featureCollection> ;
+            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl> ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampleCollection/schema.yaml> ;
+            prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.geo.json-fg.feature-lenient>,
         <bblocks://ogc.geo.json-fg.featureCollection-lenient>,
         <bblocks://ogc.sosa.features.sample>,
@@ -385,7 +386,7 @@
         [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.sampler> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Sampler ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -396,12 +397,7 @@
         "sosa",
         "ssn",
         "system" ;
-    prof:hasResource [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
-            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampler/schema.yaml> ;
             prof:hasRole role:schema ],
@@ -409,6 +405,11 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampler/context.jsonld> ;
             prof:hasRole role:mapping ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
+            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
+            prof:hasRole role:validation ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampler/schema.json> ;
@@ -429,12 +430,12 @@
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/samplingCollection/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.samplingCollection> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/samplingCollection/index.md> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/samplingCollection/index.md> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.samplingCollection> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:SamplingCollection ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -450,24 +451,24 @@
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
             prof:hasRole role:validation ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
+            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/samplingCollection/schema.yaml> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/samplingCollection/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
-            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.geo.features.featureCollection> ;
             prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl> ;
             prof:hasRole role:validation ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/samplingCollection/schema.yaml> ;
-            prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/samplingCollection/schema.json> ;
@@ -475,6 +476,7 @@
     prof:isProfileOf <bblocks://ogc.sosa.features.executionCollection> ;
     bblocks:dependsOn <bblocks://ogc.geo.json-fg.feature-lenient>,
         <bblocks://ogc.geo.json-fg.featureCollection-lenient>,
+        <bblocks://ogc.sosa.features.executionCollection>,
         <bblocks://ogc.sosa.features.sampling>,
         <bblocks://ogc.sosa.properties.samplingCollection> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
@@ -488,14 +490,14 @@
     rdfs:label "Sensor Feature" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `obs-cpt/Observer` requirement class for `sosa:Sensor` - the ISO 19156:2023 UML class is named `Observer`; SOSA keeps the name `Sensor` for backward compatibility. This building block defines a GeoJSON feature containing a SOSA Sensor - a System that implements, or is used by, a Sensing/Observing Procedure - using the properties defined in the Sensor Properties schema."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/sensor/index.json> ],
-        [ dct:format "text/markdown" ;
+    dct:description [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/sensor/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/sensor/index.json> ],
         [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.sensor> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Sensor ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -511,18 +513,18 @@
             rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
             prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
             prof:hasRole role:validation ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sensor/schema.json> ;
-            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sensor/context.jsonld> ;
+            prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sensor/schema.yaml> ;
             prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sensor/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sensor/schema.json> ;
+            prof:hasRole role:schema ] ;
     prof:isProfileOf <bblocks://ogc.sosa.features.system> ;
     bblocks:dependsOn <bblocks://ogc.sosa.features.system>,
         <bblocks://ogc.sosa.properties.sensor> ;
@@ -537,14 +539,14 @@
     rdfs:label "Alignment with ISO 19156 (OMS)" ;
     dct:abstract "Documents, class by class, how the SOSA-based building blocks in this register realize the ISO 19156:2023 Observations, Measurements and Samples (OMS) conceptual model, and identifies which building blocks are SOSA/SSN generalizations with no direct OMS counterpart."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-09-10T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.oms-alignment> ],
-        [ dct:format "text/markdown" ;
+    dct:description [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/oms-alignment/index.md> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.oms-alignment> ],
         [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/oms-alignment/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://github.com/w3c/sdw-sosa-ssn/blob/gh-pages/ssn/rdf/ontology/extensions/sosa-oms.ttl>,
         <https://www.iso.org/standard/82463.html>,
         <https://www.ogc.org/standards/om/>,
@@ -569,14 +571,14 @@
     rdfs:label "Tests for SOSA specification" ;
     dct:abstract "This BuildingBlock adds test cases from the SOSA specification to the base Observation properties model"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/index.json> ],
+        [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/index.md> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/index.json> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/index.md> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-26"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "Tests for SOSA specification" ;
@@ -598,14 +600,14 @@
     rdfs:label "SOSA specification examples: Actuations" ;
     dct:abstract "Examples from the SOSA/SSN specification whose root resource is a actuations resource. Each Turtle example is validated against the SHACL rules of `ogc.sosa.properties.actuation`, and converted to JSON-LD by the `ttl-to-jsonld` transform, whose output is validated against the `ogc.sosa.properties.actuation` building block (JSON Schema, JSON-LD context and SHACL)."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/actuations/index.json> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.actuations> ],
         [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/actuations/index.md> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.actuations> ] ;
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/actuations/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "SOSA specification examples: Actuations" ;
@@ -617,22 +619,22 @@
         "sosa",
         "ssn" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/actuations/schema.yaml> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/actuations/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/actuations/context.jsonld> ;
             prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/actuations/schema.yaml> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/actuations/schema.json> ;
-            prof:hasRole role:schema ] ;
+            prof:hasRole role:validation ] ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.actuation> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -645,14 +647,14 @@
     rdfs:label "SOSA specification examples: Deployments" ;
     dct:abstract "Examples from the SOSA/SSN specification whose root resource is a deployments resource. Each Turtle example is validated against the SHACL rules of `ogc.sosa.properties.deployment`, and converted to JSON-LD by the `ttl-to-jsonld` transform, whose output is validated against the `ogc.sosa.properties.deployment` building block (JSON Schema, JSON-LD context and SHACL)."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.deployments> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/deployments/index.json> ],
         [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/deployments/index.md> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/deployments/index.json> ] ;
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.deployments> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "SOSA specification examples: Deployments" ;
@@ -663,18 +665,18 @@
         "observations",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/deployments/context.jsonld> ;
-            prof:hasRole role:mapping ],
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/deployments/schema.yaml> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/deployments/schema.json> ;
             prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/deployments/schema.yaml> ;
-            prof:hasRole role:schema ] ;
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/deployments/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.deployment> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -687,14 +689,14 @@
     rdfs:label "SOSA specification examples: Observation Collections" ;
     dct:abstract "Examples from the SOSA/SSN specification whose root resource is a observation collections resource. Each Turtle example is validated against the SHACL rules of `ogc.sosa.properties.observationCollection`, and converted to JSON-LD by the `ttl-to-jsonld` transform, whose output is validated against the `ogc.sosa.properties.observationCollection` building block (JSON Schema, JSON-LD context and SHACL)."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/observation-collections/index.md> ],
-        [ dct:format "text/html" ;
+    dct:description [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.observation-collections> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/observation-collections/index.md> ],
         [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/observation-collections/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-21"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "SOSA specification examples: Observation Collections" ;
@@ -705,20 +707,7 @@
         "observations",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/observation-collections/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/observation-collections/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/observation-collections/context.jsonld> ;
             prof:hasRole role:mapping ],
@@ -726,7 +715,20 @@
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.observation> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl> ;
-            prof:hasRole role:validation ] ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/observation-collections/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/observation-collections/schema.yaml> ;
+            prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.observationCollection> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -739,14 +741,14 @@
     rdfs:label "SOSA specification examples: Observations" ;
     dct:abstract "Examples from the SOSA/SSN specification whose root resource is a observations resource. Each Turtle example is validated against the SHACL rules of `ogc.sosa.properties.observation`, and converted to JSON-LD by the `ttl-to-jsonld` transform, whose output is validated against the `ogc.sosa.properties.observation` building block (JSON Schema, JSON-LD context and SHACL)."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/observations/index.json> ],
-        [ dct:format "text/html" ;
+    dct:description [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.observations> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/observations/index.json> ],
         [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/observations/index.md> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-21"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "SOSA specification examples: Observations" ;
@@ -757,7 +759,11 @@
         "observations",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/observations/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/observations/context.jsonld> ;
             prof:hasRole role:mapping ],
@@ -766,19 +772,15 @@
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
             prof:hasRole role:validation ],
-        [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.sosa.properties.observation> ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl> ;
-            prof:hasRole role:validation ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/observations/schema.json> ;
             prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/observations/schema.yaml> ;
-            prof:hasRole role:schema ] ;
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.sosa.properties.observation> ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl> ;
+            prof:hasRole role:validation ] ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.observation> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -791,14 +793,14 @@
     rdfs:label "SOSA specification examples: Platforms" ;
     dct:abstract "Examples from the SOSA/SSN specification whose root resource is a platforms resource. Each Turtle example is validated against the SHACL rules of `ogc.sosa.properties.platform`, and converted to JSON-LD by the `ttl-to-jsonld` transform, whose output is validated against the `ogc.sosa.properties.platform` building block (JSON Schema, JSON-LD context and SHACL)."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
+    dct:description [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/platforms/index.md> ],
+        [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/platforms/index.json> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.platforms> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/platforms/index.md> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.platforms> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "SOSA specification examples: Platforms" ;
@@ -833,14 +835,14 @@
     rdfs:label "SOSA specification examples: Sample Collections" ;
     dct:abstract "Examples from the SOSA/SSN specification whose root resource is a sample collections resource. Each Turtle example is validated against the SHACL rules of `ogc.sosa.properties.sampleCollection`, and converted to JSON-LD by the `ttl-to-jsonld` transform, whose output is validated against the `ogc.sosa.properties.sampleCollection` building block (JSON Schema, JSON-LD context and SHACL)."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/sample-collections/index.md> ],
-        [ dct:format "text/html" ;
+    dct:description [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.sample-collections> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/sample-collections/index.md> ],
         [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/sample-collections/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "SOSA specification examples: Sample Collections" ;
@@ -852,17 +854,17 @@
         "sosa",
         "ssn" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/sample-collections/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/sample-collections/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/sample-collections/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/sample-collections/schema.json> ;
-            prof:hasRole role:schema ] ;
+            prof:hasRole role:mapping ] ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.sampleCollection> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -875,14 +877,14 @@
     rdfs:label "SOSA specification examples: Samples" ;
     dct:abstract "Examples from the SOSA/SSN specification whose root resource is a samples resource. Each Turtle example is validated against the SHACL rules of `ogc.sosa.properties.sample`, and converted to JSON-LD by the `ttl-to-jsonld` transform, whose output is validated against the `ogc.sosa.properties.sample` building block (JSON Schema, JSON-LD context and SHACL)."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/samples/index.json> ],
-        [ dct:format "text/markdown" ;
+    dct:description [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/samples/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/samples/index.json> ],
         [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.samples> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "SOSA specification examples: Samples" ;
@@ -893,14 +895,14 @@
         "observations",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/samples/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/samples/context.jsonld> ;
             prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/samples/schema.yaml> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/samples/schema.json> ;
@@ -917,14 +919,14 @@
     rdfs:label "SOSA specification examples: Samplings" ;
     dct:abstract "Examples from the SOSA/SSN specification whose root resource is a samplings resource. Each Turtle example is validated against the SHACL rules of `ogc.sosa.properties.sampling`, and converted to JSON-LD by the `ttl-to-jsonld` transform, whose output is validated against the `ogc.sosa.properties.sampling` building block (JSON Schema, JSON-LD context and SHACL)."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.samplings> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/samplings/index.json> ],
         [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/samplings/index.md> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/samplings/index.json> ] ;
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.samplings> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "SOSA specification examples: Samplings" ;
@@ -935,7 +937,15 @@
         "observations",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/samplings/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/samplings/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/samplings/context.jsonld> ;
             prof:hasRole role:mapping ],
@@ -943,15 +953,7 @@
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/samplings/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/samplings/schema.json> ;
-            prof:hasRole role:schema ] ;
+            prof:hasRole role:validation ] ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.sampling> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -966,12 +968,12 @@
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/spec-examples/systems/index.md> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.systems> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/systems/index.json> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/spec-examples/systems/index.json> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.spec-examples.systems> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "SOSA specification examples: Systems (Sensors, Actuators, Samplers)" ;
@@ -983,16 +985,16 @@
         "sosa",
         "ssn" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/systems/schema.yaml> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/systems/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/systems/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/systems/schema.json> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/systems/schema.yaml> ;
             prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.system> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
@@ -1003,18 +1005,18 @@
 
 <https://opengeospatial.github.io/ogcapi-sosa/build/bblocks.ttl> a prov:Entity ;
     dct:format "text/turtle" ;
-    prov:wasAttributedTo _:Nc2a961285b9d4970ae026290246b31bf ;
+    prov:wasAttributedTo _:N55d5524020dd4ce98425fa449e76bc58 ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2026-10-28T05:49:23.768055"^^xsd:dateTime ;
-            prov:startedAtTime "2026-10-28T05:49:23.456250"^^xsd:dateTime ;
+            prov:endedAtTime "2026-11-30T11:29:46.527719"^^xsd:dateTime ;
+            prov:startedAtTime "2026-11-30T11:29:46.213251"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
                     dct:format "application/yaml" ;
                     rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ],
                 [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:6fe555a5ea52cd449b9cbf87d5e9853ce2d24235" ;
+                    dct:hasVersion "git:00d2c3279aa1495eba4f092f1a9df8d3d4d0ab75" ;
                     rdfs:seeAlso <https://opengeospatial.github.io/ogcapi-sosa/build/register.json> ] ;
-            prov:wasAssociatedWith _:Nc2a961285b9d4970ae026290246b31bf ] .
+            prov:wasAssociatedWith _:N55d5524020dd4ce98425fa449e76bc58 ] .
 
 <https://www.iso.org/standard/82463.html> rdfs:label "ISO 19156:2023 - Geographic information - Observations, measurements and samples" .
 
@@ -1031,14 +1033,14 @@
     rdfs:label "Actuation Feature" ;
     dct:abstract "OMS alignment: `sosa:Actuation` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart, since actuation is outside the scope of O&M/OMS, which standardizes observation and sampling only; see the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines a GeoJSON feature for a SOSA Actuation - the Act of carrying out an Actuating Procedure to change the state of the world via an Actuator. Uses the properties defined in the Actuation Properties schema."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/actuation/index.md> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/actuation/index.json> ],
         [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.actuation> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/actuation/index.json> ] ;
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/actuation/index.md> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Actuation ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1049,27 +1051,27 @@
         "sosa",
         "ssn" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/actuation/schema.json> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/actuation/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
             prof:hasRole role:validation ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/actuation/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/actuation/schema.yaml> ;
-            prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
             prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
-            prof:hasRole role:validation ] ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/actuation/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/actuation/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     prof:isProfileOf <bblocks://ogc.sosa.features.execution> ;
     bblocks:dependsOn <bblocks://ogc.sosa.features.execution>,
         <bblocks://ogc.sosa.properties.actuation> ;
@@ -1084,14 +1086,14 @@
     rdfs:label "SOSA Observation Feature" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `obs-cpt/Observation` requirement class for `sosa:Observation`. This building blocks defines a GeoJSON feature containing a SOSA Observation, using the properties defined in the Observation Properties schema"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-05-18T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.observation> ],
-        [ dct:format "text/markdown" ;
+    dct:description [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/observation/index.md> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.observation> ],
         [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/observation/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "SOSA Observation Feature" ;
@@ -1102,8 +1104,8 @@
         "sosa",
         "ssn" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observation/schema.json> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observation/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
@@ -1114,10 +1116,6 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observation/context.jsonld> ;
             prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observation/schema.yaml> ;
-            prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.observation> ;
@@ -1127,7 +1125,11 @@
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
             prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
-            prof:hasRole role:validation ] ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/observation/schema.json> ;
+            prof:hasRole role:schema ] ;
     prof:isProfileOf <bblocks://ogc.sosa.features.execution> ;
     bblocks:dependsOn <bblocks://ogc.sosa.features.execution>,
         <bblocks://ogc.sosa.properties.observation> ;
@@ -1142,14 +1144,14 @@
     rdfs:label "Sample Feature" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `sam-cpt/Sample` requirement class for `sosa:Sample`. This building block defines a GeoJSON feature containing a SOSA Sample, using the properties defined in the Sample Properties schema."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/sample/index.json> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.sample> ],
         [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/sample/index.md> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.sample> ] ;
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/sample/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Sample ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1159,7 +1161,12 @@
         "sample",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+    prof:hasResource [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
+            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sample/schema.json> ;
             prof:hasRole role:schema ],
@@ -1170,12 +1177,7 @@
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sample/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
-            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
-            prof:hasRole role:validation ] ;
+            prof:hasRole role:schema ] ;
     bblocks:dependsOn <bblocks://ogc.geo.json-fg.feature-lenient>,
         <bblocks://ogc.sosa.properties.sample> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
@@ -1189,14 +1191,14 @@
     rdfs:label "Sampling Feature" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `sam-cpt/Sampling` requirement class for `sosa:Sampling`. This building block defines a GeoJSON feature for a SOSA Sampling - the Act of carrying out a Sampling Procedure to create or transform one or more samples. Uses the properties defined in the Sampling Properties schema."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/sampling/index.md> ],
-        [ dct:format "text/html" ;
+    dct:description [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.sampling> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/sampling/index.json> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/sampling/index.json> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/sampling/index.md> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Sampling ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1206,28 +1208,28 @@
         "sampling",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampling/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
-            prof:hasRole role:validation ],
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampling/context.jsonld> ;
+            prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampling/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampling/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
             prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
             prof:hasRole role:validation ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/sampling/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
+            prof:hasRole role:validation ] ;
     prof:isProfileOf <bblocks://ogc.sosa.features.execution> ;
     bblocks:dependsOn <bblocks://ogc.sosa.features.execution>,
         <bblocks://ogc.sosa.properties.sampling> ;
@@ -1242,14 +1244,14 @@
     rdfs:label "ActuationCollection Properties" ;
     dct:abstract "OMS alignment: `sosa:ActuationCollection` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart, since actuation is outside the scope of O&M/OMS, which standardizes observation and sampling only; see the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines the set of properties for a SOSA ActuationCollection - a collection of one or more Actuations, whose members share a common value for one or more properties."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/actuationCollection/index.json> ],
-        [ dct:format "text/html" ;
+    dct:description [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.actuationCollection> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/actuationCollection/index.md> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/actuationCollection/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/actuationCollection/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:ActuationCollection ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1260,23 +1262,23 @@
         "o&m",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/actuationCollection/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/actuationCollection/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/actuationCollection/context.jsonld> ;
             prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/actuationCollection/schema.yaml> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
-            prof:hasRole role:validation ] ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/actuationCollection/schema.json> ;
+            prof:hasRole role:schema ] ;
     prof:isProfileOf <bblocks://ogc.sosa.properties.executionCollection> ;
     bblocks:dependsOn <bblocks://ogc.ogc-utils.iri-or-curie>,
         <bblocks://ogc.sosa.properties.actuation>,
@@ -1292,14 +1294,14 @@
     rdfs:label "Actuator Properties" ;
     dct:abstract "OMS alignment: `sosa:Actuator` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart, since actuation is outside the scope of O&M/OMS, which standardizes observation and sampling only; see the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines the set of properties for a SOSA Actuator - a System that is used by, or implements, an Actuating Procedure that changes the state of the world."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/actuator/index.md> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/actuator/index.json> ],
         [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.actuator> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/actuator/index.json> ] ;
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/actuator/index.md> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Actuator ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1310,18 +1312,18 @@
         "sosa",
         "ssn",
         "system" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/actuator/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/actuator/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/actuator/schema.yaml> ;
-            prof:hasRole role:schema ] ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/actuator/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     prof:isProfileOf <bblocks://ogc.sosa.properties.system> ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.system> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
@@ -1335,14 +1337,14 @@
     rdfs:label "Observation Properties (SOSA OWA)" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `obs-cpt/Observation` requirement class for `sosa:Observation`, under an Open World Assumption profile. This is set of properties defined by the SOSA ontology, assuming a \"Open World Assumption\" where mandatory properties may be provided by other related objects."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.observation-owa> ],
+        [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/observation-owa/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/observation-owa/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.observation-owa> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/observation-owa/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "Observation Properties (SOSA OWA)" ;
@@ -1353,14 +1355,14 @@
         "observations",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observation-owa/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observation-owa/context.jsonld> ;
             prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observation-owa/schema.json> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observation-owa/schema.yaml> ;
@@ -1383,14 +1385,14 @@
     rdfs:label "Sampler Properties" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `sam-cpt/Sampler` requirement class for `sosa:Sampler`. This building block defines the set of properties for a SOSA Sampler - a System that is used by, or implements, a Sampling Procedure to create or transform one or more samples."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
+    dct:description [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/sampler/index.md> ],
+        [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/sampler/index.json> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.sampler> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/sampler/index.md> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.sampler> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Sampler ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1405,14 +1407,14 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampler/schema.yaml> ;
             prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampler/context.jsonld> ;
-            prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampler/schema.json> ;
-            prof:hasRole role:schema ] ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampler/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     prof:isProfileOf <bblocks://ogc.sosa.properties.system> ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.system> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
@@ -1433,7 +1435,7 @@
         [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/samplingCollection/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:SamplingCollection ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1444,23 +1446,23 @@
         "sampling",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/samplingCollection/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/samplingCollection/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/samplingCollection/context.jsonld> ;
             prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/samplingCollection/schema.json> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
-            prof:hasRole role:validation ] ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/samplingCollection/schema.yaml> ;
+            prof:hasRole role:schema ] ;
     prof:isProfileOf <bblocks://ogc.sosa.properties.executionCollection> ;
     bblocks:dependsOn <bblocks://ogc.ogc-utils.iri-or-curie>,
         <bblocks://ogc.sosa.properties.executionCollection>,
@@ -1476,14 +1478,14 @@
     rdfs:label "SOSA Sensor" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `obs-cpt/Observer` requirement class for `sosa:Sensor` - the ISO 19156:2023 UML class is named `Observer`; SOSA keeps the name `Sensor` for backward compatibility. An identifiable entity that can generate Observations pertaining to an ObservableProperty by implementing an ObservingProcedure. Device, agent (including humans), or software (simulation) involved in, or implementing, a Procedure. Sensors respond to a stimulus, e.g., a change in the environment, or input data composed from the results of prior Observations, and generate a Result. Sensors can be hosted by Platforms."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-12-05T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.sensor> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/sensor/index.json> ],
         [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/sensor/index.md> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/sensor/index.json> ] ;
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.sensor> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "SOSA Sensor" ;
@@ -1493,17 +1495,17 @@
         "observations",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sensor/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sensor/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sensor/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sensor/schema.yaml> ;
             prof:hasRole role:schema ] ;
     prof:isProfileOf <bblocks://ogc.sosa.properties.system> ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.system> ;
@@ -1518,14 +1520,14 @@
     rdfs:label "Deployment Properties" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `obs-cpt/Deployment` requirement class for `sosa:Deployment`. This building block defines the set of properties for a SOSA Deployment - the arrangement of one or more Assets to execute Procedures with respect to designated features of interest, typically for a period of time."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/deployment/index.json> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.deployment> ],
         [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/deployment/index.md> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.deployment> ] ;
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/deployment/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Deployment ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1561,12 +1563,12 @@
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/observationCollection/index.json> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/observationCollection/index.md> ],
         [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.observationCollection> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.observationCollection> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/observationCollection/index.md> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "ObservationCollection Properties" ;
@@ -1576,28 +1578,28 @@
         "o&m",
         "observations",
         "sosa" ;
-    prof:hasResource [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.sosa.properties.observation> ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observationCollection/schema.yaml> ;
             prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observationCollection/schema.json> ;
-            prof:hasRole role:schema ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
+            prof:hasRole role:validation ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observationCollection/context.jsonld> ;
             prof:hasRole role:mapping ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
-            prof:hasRole role:validation ] ;
+            rdfs:seeAlso <bblocks://ogc.sosa.properties.observation> ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl> ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observationCollection/schema.json> ;
+            prof:hasRole role:schema ] ;
     prof:isProfileOf <bblocks://ogc.sosa.properties.executionCollection> ;
     bblocks:dependsOn <bblocks://ogc.ogc-utils.iri-or-curie>,
         <bblocks://ogc.sosa.properties.executionCollection>,
@@ -1613,14 +1615,14 @@
     rdfs:label "SOSA Platform" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `obs-cpt/Host` requirement class for `sosa:Platform`. This building block defines the set of properties for an observation Platform according to the SOSA/SSN specification. These properties may be directly included into a root element of a JSON object or used in the properties container of a GeoJSON feature."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-12-05T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/platform/index.md> ],
-        [ dct:format "text/html" ;
+    dct:description [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.platform> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/platform/index.json> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/platform/index.json> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/platform/index.md> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "SOSA Platform" ;
@@ -1630,14 +1632,14 @@
         "observations",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/platform/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/platform/context.jsonld> ;
             prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/platform/schema.json> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/platform/schema.yaml> ;
@@ -1655,14 +1657,14 @@
     rdfs:label "SampleCollection Properties" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `sam-basic/SampleCollection` requirement class for `sosa:SampleCollection`. This building block defines the set of properties for a SOSA SampleCollection - a collection of one or more Samples, whose members share a common value for one or more properties."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.sampleCollection> ],
-        [ dct:format "text/markdown" ;
+    dct:description [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/sampleCollection/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/sampleCollection/index.json> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/sampleCollection/index.json> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.sampleCollection> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:SampleCollection ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1673,14 +1675,14 @@
         "sample",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampleCollection/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampleCollection/context.jsonld> ;
             prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampleCollection/schema.yaml> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampleCollection/schema.json> ;
@@ -1698,14 +1700,14 @@
     rdfs:label "Actuation Properties" ;
     dct:abstract "OMS alignment: `sosa:Actuation` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart, since actuation is outside the scope of O&M/OMS, which standardizes observation and sampling only; see the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines the set of properties for a SOSA Actuation - the Act of carrying out an Actuating Procedure to change the state of the world via an Actuator."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/actuation/index.json> ],
-        [ dct:format "text/html" ;
+    dct:description [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.actuation> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/actuation/index.md> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/actuation/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/actuation/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Actuation ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1715,11 +1717,7 @@
         "o&m",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/actuation/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo shacl: ;
+    prof:hasResource [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
@@ -1727,6 +1725,10 @@
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/actuation/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/actuation/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
@@ -1752,7 +1754,7 @@
         [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/sample/index.md> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Sample ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1762,18 +1764,18 @@
         "sample",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sample/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sample/schema.json> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sample/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sample/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+            prof:hasRole role:schema ] ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
@@ -1785,14 +1787,14 @@
     rdfs:label "Sampling Properties" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `sam-cpt/Sampling` requirement class for `sosa:Sampling`. This building block defines the set of properties for a SOSA Sampling - the Act of carrying out a Sampling Procedure to create or transform one or more samples."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/sampling/index.json> ],
-        [ dct:format "text/markdown" ;
+    dct:description [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/sampling/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/sampling/index.json> ],
         [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.sampling> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Sampling ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1803,21 +1805,21 @@
         "sosa",
         "ssn" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampling/schema.yaml> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampling/schema.json> ;
             prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampling/context.jsonld> ;
+            prof:hasRole role:mapping ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
             prof:hasRole role:validation ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampling/context.jsonld> ;
-            prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampling/schema.json> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sampling/schema.yaml> ;
             prof:hasRole role:schema ] ;
     prof:isProfileOf <bblocks://ogc.sosa.properties.execution> ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.execution> ;
@@ -1832,14 +1834,14 @@
     rdfs:label "Asset Feature" ;
     dct:abstract "OMS alignment: `sosa:Asset` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart; the nearest OMS concept is `obs-cpt/Host`, but OMS does not generalize hosting this broadly. See the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines a GeoJSON feature containing a SOSA Asset - the abstract physical or virtual entity that can be hosted, deployed, or host/deploy other Assets, using the properties defined in the Asset Properties schema. It generalizes the feature-level building blocks shared by System and Platform and is not intended to be used directly by itself."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/asset/index.md> ],
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/asset/index.json> ],
         [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.asset> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/asset/index.json> ] ;
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/asset/index.md> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:Asset ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1849,14 +1851,14 @@
         "o&m",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/asset/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/asset/context.jsonld> ;
             prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/asset/schema.yaml> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/asset/schema.json> ;
@@ -1872,6 +1874,46 @@
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
+<bblocks://ogc.sosa.properties.asset> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Asset Properties" ;
+    dct:abstract "OMS alignment: `sosa:Asset` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart; the nearest OMS concept is `obs-cpt/Host`, but OMS does not generalize hosting this broadly. See the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines the set of properties common to any SOSA Asset - the abstract physical or virtual entity that can be hosted, deployed, or host/deploy other Assets. It generalizes the properties shared by System and Platform and is not intended to be used directly by itself."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/asset/index.md> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.asset> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/asset/index.json> ] ;
+    dct:hasVersion "1.0" ;
+    dct:modified "2026-09-10"^^xsd:date ;
+    dct:source <https://www.w3.org/TR/vocab-ssn/> ;
+    rdfs:subClassOf sosa:Asset ;
+    skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
+    skos:prefLabel "Asset Properties" ;
+    skos:topConceptOf <https://opengeospatial.github.io/ogcapi-sosa/> ;
+    dcat:keyword "asset",
+        "o&m",
+        "sosa",
+        "ssn" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/asset/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/asset/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/asset/schema.json> ;
+            prof:hasRole role:schema ] ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
 <bblocks://ogc.sosa.features.executionCollection> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
@@ -1879,14 +1921,14 @@
     rdfs:label "ExecutionCollection Feature" ;
     dct:abstract "OMS alignment: `sosa:ExecutionCollection` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart, generalizing ObservationCollection, ActuationCollection and SamplingCollection, none of which OMS treats uniformly. See the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines a GeoJSON FeatureCollection containing a SOSA ExecutionCollection - the abstract collection of Executions, using the properties defined in the ExecutionCollection Properties schema. It generalizes the feature-level building blocks shared by ObservationCollection, ActuationCollection and SamplingCollection and is not intended to be used directly by itself."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.executionCollection> ],
-        [ dct:format "text/markdown" ;
+    dct:description [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/executionCollection/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/executionCollection/index.json> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/executionCollection/index.json> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.executionCollection> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:ExecutionCollection ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1897,19 +1939,23 @@
         "o&m",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/executionCollection/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/executionCollection/context.jsonld> ;
             prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/executionCollection/schema.json> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
             prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
             prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/executionCollection/schema.yaml> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.geo.features.featureCollection> ;
@@ -1919,54 +1965,11 @@
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/executionCollection/schema.yaml> ;
-            prof:hasRole role:schema ] ;
+            prof:hasRole role:validation ] ;
     prof:isProfileOf <bblocks://ogc.sosa.features.execution> ;
     bblocks:dependsOn <bblocks://ogc.geo.json-fg.featureCollection-lenient>,
+        <bblocks://ogc.sosa.features.execution>,
         <bblocks://ogc.sosa.properties.executionCollection> ;
-    bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
-    bblocks:status <http://www.opengis.net/def/status/under-development> ;
-    bblocks:validationPassed true .
-
-<bblocks://ogc.sosa.properties.asset> a skos:Concept,
-        dcat:Dataset,
-        bblocks:BBlock,
-        bblocks:Schema ;
-    rdfs:label "Asset Properties" ;
-    dct:abstract "OMS alignment: `sosa:Asset` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart; the nearest OMS concept is `obs-cpt/Host`, but OMS does not generalize hosting this broadly. See the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines the set of properties common to any SOSA Asset - the abstract physical or virtual entity that can be hosted, deployed, or host/deploy other Assets. It generalizes the properties shared by System and Platform and is not intended to be used directly by itself."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/asset/index.json> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/asset/index.md> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.asset> ] ;
-    dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
-    dct:source <https://www.w3.org/TR/vocab-ssn/> ;
-    rdfs:subClassOf sosa:Asset ;
-    skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
-    skos:prefLabel "Asset Properties" ;
-    skos:topConceptOf <https://opengeospatial.github.io/ogcapi-sosa/> ;
-    dcat:keyword "asset",
-        "o&m",
-        "sosa",
-        "ssn" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/asset/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/asset/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/asset/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
@@ -1978,14 +1981,14 @@
     rdfs:label "System Feature" ;
     dct:abstract "OMS alignment: `sosa:System` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart; OMS keeps `Observer` and `Sampler` as unrelated peers rather than subclasses of a common superclass. See the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines a GeoJSON feature containing a SOSA System - the abstract Asset that carries out Procedures, using the properties defined in the System Properties schema. It generalizes the feature-level building blocks shared by Sensor, Actuator and Sampler and is not intended to be used directly by itself."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.system> ],
+        [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/system/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/system/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.system> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/system/index.json> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:System ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -1995,7 +1998,15 @@
         "sosa",
         "ssn",
         "system" ;
-    prof:hasResource [ dct:conformsTo shacl: ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/system/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/system/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
             prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
@@ -2003,71 +2014,10 @@
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/system/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/system/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/system/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+            prof:hasRole role:schema ] ;
     prof:isProfileOf <bblocks://ogc.sosa.features.asset> ;
     bblocks:dependsOn <bblocks://ogc.sosa.features.asset>,
         <bblocks://ogc.sosa.properties.system> ;
-    bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
-    bblocks:status <http://www.opengis.net/def/status/under-development> ;
-    bblocks:validationPassed true .
-
-<bblocks://ogc.sosa.features.execution> a skos:Concept,
-        dcat:Dataset,
-        bblocks:BBlock,
-        bblocks:Schema ;
-    rdfs:label "Execution Feature" ;
-    dct:abstract "OMS alignment: `sosa:Execution` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart; OMS has no abstract superclass unifying Observation, Actuation and Sampling. See the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines a GeoJSON feature containing a SOSA Execution - the abstract act of carrying out a Procedure using a System, using the properties defined in the Execution Properties schema. It generalizes the feature-level building blocks shared by Observation, Actuation and Sampling and is not intended to be used directly by itself."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.execution> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/execution/index.json> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/execution/index.md> ] ;
-    dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
-    dct:source <https://www.w3.org/TR/vocab-ssn/> ;
-    rdfs:subClassOf sosa:Execution ;
-    skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
-    skos:prefLabel "Execution Feature" ;
-    skos:topConceptOf <https://opengeospatial.github.io/ogcapi-sosa/> ;
-    dcat:keyword "OMS",
-        "execution",
-        "o&m",
-        "sosa",
-        "ssn" ;
-    prof:hasResource [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
-            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/execution/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/execution/schema.yaml> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/execution/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
-    bblocks:dependsOn <bblocks://ogc.geo.json-fg.feature-lenient>,
-        <bblocks://ogc.sosa.properties.execution> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
@@ -2079,14 +2029,14 @@
     rdfs:label "ExecutionCollection Properties" ;
     dct:abstract "OMS alignment: `sosa:ExecutionCollection` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart, generalizing ObservationCollection, ActuationCollection and SamplingCollection, none of which OMS treats uniformly. See the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines the set of properties common to any SOSA ExecutionCollection - the abstract collection of Executions (Observations, Actuations, or Samplings). It generalizes ObservationCollection, ActuationCollection and SamplingCollection and is not intended to be used directly by itself."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.executionCollection> ],
-        [ dct:format "text/markdown" ;
+    dct:description [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/executionCollection/index.md> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/executionCollection/index.json> ] ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/executionCollection/index.json> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.executionCollection> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:ExecutionCollection ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -2106,16 +2056,69 @@
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
             prof:hasRole role:validation ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/executionCollection/context.jsonld> ;
-            prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/executionCollection/schema.json> ;
-            prof:hasRole role:schema ] ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/executionCollection/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     prof:isProfileOf <bblocks://ogc.sosa.properties.execution> ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.execution> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://ogc.sosa.features.execution> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Execution Feature" ;
+    dct:abstract "OMS alignment: `sosa:Execution` is a SOSA/SSN generalization with no direct ISO 19156 (OMS) counterpart; OMS has no abstract superclass unifying Observation, Actuation and Sampling. See the OMS alignment building block (`ogc.sosa.oms-alignment`). This building block defines a GeoJSON feature containing a SOSA Execution - the abstract act of carrying out a Procedure using a System, using the properties defined in the Execution Properties schema. It generalizes the feature-level building blocks shared by Observation, Actuation and Sampling and is not intended to be used directly by itself."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-08-29T00:00:00+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.features.execution> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/features/execution/index.json> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/features/execution/index.md> ] ;
+    dct:hasVersion "1.0" ;
+    dct:modified "2026-09-10"^^xsd:date ;
+    dct:source <https://www.w3.org/TR/vocab-ssn/> ;
+    rdfs:subClassOf sosa:Execution ;
+    skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
+    skos:prefLabel "Execution Feature" ;
+    skos:topConceptOf <https://opengeospatial.github.io/ogcapi-sosa/> ;
+    dcat:keyword "OMS",
+        "execution",
+        "o&m",
+        "sosa",
+        "ssn" ;
+    prof:hasResource [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
+            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/execution/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/execution/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/features/execution/schema.json> ;
+            prof:hasRole role:schema ] ;
+    bblocks:dependsOn <bblocks://ogc.geo.json-fg.feature-lenient>,
+        <bblocks://ogc.sosa.properties.execution> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
@@ -2134,7 +2137,7 @@
         [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.system> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-09-10"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     rdfs:subClassOf sosa:System ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
@@ -2145,17 +2148,17 @@
         "ssn",
         "system" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/system/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/system/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/system/context.jsonld> ;
-            prof:hasRole role:mapping ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/system/schema.json> ;
-            prof:hasRole role:schema ] ;
+            prof:hasRole role:mapping ] ;
     prof:isProfileOf <bblocks://ogc.sosa.properties.asset> ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.asset> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
@@ -2169,14 +2172,14 @@
     rdfs:label "Observation Properties" ;
     dct:abstract "OMS alignment: implements the ISO 19156:2023 (OGC Topic 20 / O&M 3.0) `obs-cpt/Observation` requirement class for `sosa:Observation`. This building block defines the set of properties for an observation according to the SOSA/SSN specification. These properties may be directly included into a root element of a JSON object or used in the properties container of a GeoJSON feature."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-13T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/observation/index.md> ],
+    dct:description [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.observation> ],
         [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/json-full/sosa/properties/observation/index.json> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/bblock/ogc.sosa.properties.observation> ] ;
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://opengeospatial.github.io/ogcapi-sosa/build/generateddocs/markdown/sosa/properties/observation/index.md> ] ;
     dct:hasVersion "1.0" ;
-    dct:modified "2026-10-28"^^xsd:date ;
+    dct:modified "2026-10-20"^^xsd:date ;
     dct:source <https://www.w3.org/TR/vocab-ssn/> ;
     skos:inScheme <https://opengeospatial.github.io/ogcapi-sosa/> ;
     skos:prefLabel "Observation Properties" ;
@@ -2186,28 +2189,28 @@
         "observations",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo shacl: ;
-            dct:format "text/turtle" ;
-            rdfs:seeAlso <bblocks://ogc.sosa.properties.observation> ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observation/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observation/schema.yaml> ;
-            prof:hasRole role:schema ],
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observation/context.jsonld> ;
+            prof:hasRole role:mapping ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
             prof:hasRole role:validation ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observation/context.jsonld> ;
-            prof:hasRole role:mapping ] ;
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observation/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/observation/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.sosa.properties.observation> ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/observation/shapes.shacl> ;
+            prof:hasRole role:validation ] ;
     bblocks:dependsOn <bblocks://ogc.sosa.properties.execution>,
         <bblocks://ogc.sosa.properties.observation-owa> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/development> ;
@@ -2239,7 +2242,11 @@
         "o&m",
         "sosa",
         "ssn" ;
-    prof:hasResource [ dct:conformsTo shacl: ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/execution/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.sosa.properties.execution> ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/_sources/properties/execution/shapes.shacl> ;
@@ -2248,10 +2255,6 @@
             dct:format "application/json" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/execution/schema.json> ;
             prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/execution/context.jsonld> ;
-            prof:hasRole role:mapping ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
             dct:format "application/yaml" ;
             prof:hasArtifact <https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/execution/schema.yaml> ;
@@ -2275,7 +2278,7 @@ Each fragment allows for transparent and validatable use of JSON-LD contexts to 
 
  Each building block allows for examples transformed to RDF, which in turn allows for the use of SHACL rules to enforce the semantics of the SOSA and OMS specifications.
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2026-10-28T05:47:42.243834"^^xsd:dateTime ;
+    dct:modified "2026-11-30T11:28:21.746959"^^xsd:dateTime ;
     void:sparqlEndpoint <https://defs-dev.opengis.net/fuseki/query> ;
     owl:imports <https://opengeospatial.github.io/bblocks/register.json> ;
     skos:hasTopConcept <bblocks://ogc.sosa>,
@@ -2330,20 +2333,20 @@ Each fragment allows for transparent and validatable use of JSON-LD contexts to 
             dct:type "text/turtle" ;
             ns1:relation <http://www.iana.org/assignments/relation/self> ;
             ns2:hasTarget <https://opengeospatial.github.io/ogcapi-sosa/build/bblocks.ttl> ],
-        [ rdfs:label "This Building Blocks Register in JSON-LD format" ;
-            dct:type "application/ld+json" ;
-            ns1:relation <http://www.iana.org/assignments/relation/self> ;
-            ns2:hasTarget <https://opengeospatial.github.io/ogcapi-sosa/build/bblocks.jsonld> ],
         [ rdfs:label "This Building Blocks Register in JSON format" ;
             dct:type "application/json" ;
             ns1:relation <http://www.iana.org/assignments/relation/self> ;
-            ns2:hasTarget <https://opengeospatial.github.io/ogcapi-sosa/build/register.json> ] ;
+            ns2:hasTarget <https://opengeospatial.github.io/ogcapi-sosa/build/register.json> ],
+        [ rdfs:label "This Building Blocks Register in JSON-LD format" ;
+            dct:type "application/ld+json" ;
+            ns1:relation <http://www.iana.org/assignments/relation/self> ;
+            ns2:hasTarget <https://opengeospatial.github.io/ogcapi-sosa/build/bblocks.jsonld> ] ;
     foaf:homepage <https://opengeospatial.github.io/ogcapi-sosa/> ;
     bblocks:hasValidationReport <https://opengeospatial.github.io/ogcapi-sosa/build/tests/report.html> .
 
-_:Nc2a961285b9d4970ae026290246b31bf a prov:Agent,
+_:N55d5524020dd4ce98425fa449e76bc58 a prov:Agent,
         schema:SoftwareApplication ;
     rdfs:label "OGC-NA tools" ;
-    dct:hasVersion "0.5.36" ;
+    dct:hasVersion "0.6.0" ;
     rdfs:seeAlso <https://github.com/opengeospatial/ogc-na-tools> .
 

@@ -1,5 +1,5 @@
 Validation report for ogc.sosa.properties.observation - Observation Properties
-Generated 2026-10-28T05:48:07.150540+00:00
+Generated 2026-11-30T11:28:45.479962+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -9,61 +9,28 @@ Using result-time-2-fail.ttl from test resources
 === End Files ===
 
 === SHACL ===
-Validation result for _sources/properties/observation/shapes.shacl:
-  Validation Report
-  Conforms: True
-  
+Validation result for _sources/properties/observation/shapes.shacl: no results
 Focus nodes for _sources/properties/observation/shapes.shacl:
+ - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: _:n9771daa50662488990643e38850793b7b1
  - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: *none*
  - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: _:n9c5609558fbe41b8b29d94f97ef62aa9b1
 
+Validation result for _sources/properties/execution/shapes.shacl: 1 violation
 
 ** Validation error **
-Validation result for _sources/properties/execution/shapes.shacl:
-  Validation Report
-  Conforms: False
-  Results (1):
-  Constraint Violation in SPARQLConstraintComponent (http://www.w3.org/ns/shacl#SPARQLConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: <https://www.ogc.org/rules/sosa/#testRequiredTime>
-  	Focus Node: [ rdf:type sosa:Observation ; sosa:hasFeatureOfInterest [ ] ; sosa:hasSimpleResult Literal("") ; sosa:observedProperty [ ] ; sosa:phenomenonTime Literal("2024-12-31T00:00:00+00:00" = 2024-12-31 00:00:00+00:00, datatype=xsd:dateTime) ; sosa:resultTime Literal("2025-01-01T00:00:00+00:00" = 2025-01-01 00:00:00+00:00, datatype=xsd:dateTime), Literal("2025-01-02T00:00:00+00:00" = 2025-01-02 00:00:00+00:00, datatype=xsd:dateTime) ]
-  	Value Node: Literal("2 values")
-  	Result Path: sosa:resultTime
-  	Source Constraint: [ sh:message Literal("At most one {?path} is allowed. A member of a collection with several {?path} values must give its own: {?value}") ; sh:select Literal("
-              PREFIX sosa: <http://www.w3.org/ns/sosa/>
-              PREFIX geojson: <https://purl.org/geojson/vocab#>
-              SELECT $this ?path (CONCAT(STR(COUNT(DISTINCT ?time)), ' values') AS ?value) WHERE {
-                  {
-                      $this ?path ?time .
-                      FILTER(?path IN (sosa:resultTime, sosa:phenomenonTime))
-                  } UNION {
-                      # Binding ?path first (rather than filtering it afterwards) means the costly
-                      # "nearer" test below runs only for time values, not for every property of the
-                      # collection (e.g. all its features). VALUES is not allowed in SHACL-SPARQL.
-                      { BIND(sosa:resultTime AS ?path) } UNION { BIND(sosa:phenomenonTime AS ?path) }
-                      ?holder (sosa:hasMember|geojson:features|^sosa:memberOf)+ $this ;
-                          ?path ?time .
-                      FILTER NOT EXISTS { $this ?path ?own }
-                      FILTER NOT EXISTS {
-                          ?holder (sosa:hasMember|geojson:features|^sosa:memberOf)+ ?nearer .
-                          ?nearer (sosa:hasMember|geojson:features|^sosa:memberOf)+ $this ;
-                              ?path ?nearerTime .
-                      }
-                  }
-              }
-              GROUP BY $this ?path
-              HAVING (COUNT(DISTINCT ?time) > 1)
-          ") ]
-  	Message: At most one http://www.w3.org/ns/sosa/resultTime is allowed. A member of a collection with several http://www.w3.org/ns/sosa/resultTime values must give its own: 2 values
-  
+Violation (sh:SPARQLConstraintComponent):
+  Source shape: <https://www.ogc.org/rules/sosa/#testRequiredTime>
+  Focus node: _:n9771daa50662488990643e38850793b7b1
+  Result path: sosa:resultTime
+  Value: "2 values"
+  Message: At most one http://www.w3.org/ns/sosa/resultTime is allowed. A member of a collection with several http://www.w3.org/ns/sosa/resultTime values must give its own: 2 values
 Focus nodes for _sources/properties/execution/shapes.shacl:
- - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: 
- - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: _:n9c5609558fbe41b8b29d94f97ef62aa9b1
- - Shape <https://www.ogc.org/rules/sosa/#testResult>: _:n9c5609558fbe41b8b29d94f97ef62aa9b1
- - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
+ - Shape <https://www.ogc.org/rules/sosa/#testResult>: _:n9771daa50662488990643e38850793b7b1
  - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: _:n9c5609558fbe41b8b29d94f97ef62aa9b1
+ - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: _:n9771daa50662488990643e38850793b7b1
+ - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: _:n9771daa50662488990643e38850793b7b1
+ - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
+ - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: 
 
 === End SHACL ===
 

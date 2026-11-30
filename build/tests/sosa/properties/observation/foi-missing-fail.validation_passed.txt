@@ -1,5 +1,5 @@
 Validation report for ogc.sosa.properties.observation - Observation Properties
-Generated 2026-10-28T05:48:06.749457+00:00
+Generated 2026-11-30T11:28:45.012306+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -20,41 +20,33 @@ Failed validating 'required' in schema['allOf'][1]['allOf'][0]:
     {'required': ['hasFeatureOfInterest']}
 
 On instance:
-    {'hasSimpleResult': 1,
-     'observedProperty': 'something',
-     'resultTime': '2016-05-04T02:27:02.0Z'}
+    {'observedProperty': 'something',
+     'resultTime': '2016-05-04T02:27:02.0Z',
+     'hasSimpleResult': 1}
 === End JSON Schema ===
 
 === SHACL ===
-Validation result for _sources/properties/observation/shapes.shacl:
-  Validation Report
-  Conforms: True
-  
+Validation result for _sources/properties/observation/shapes.shacl: no results
 Focus nodes for _sources/properties/observation/shapes.shacl:
+ - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: _:N64c5be622a3741dabe1820932b2de199
  - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: *none*
  - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: _:N0c16bdcbe3624b42af33639c9f13ab85
 
+Validation result for _sources/properties/execution/shapes.shacl: 1 violation
 
 ** Validation error **
-Validation result for _sources/properties/execution/shapes.shacl:
-  Validation Report
-  Conforms: False
-  Results (1):
-  Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
-  	Severity: sh:Violation
-  	Source Shape: [ sh:message Literal("Feature of interest (sosa:hasFeatureOfInterest/sosa:isFeatureOfInterestOf) is required in Collection or Execution(Observation/Actuation/Sampling)") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:path ( [ sh:zeroOrMorePath [ sh:oneOrMorePath <http://recursion.too.deep> ] ] [ sh:alternativePath ( sosa:hasFeatureOfInterest <http://recursion.too.deep> ) ] ) ]
-  	Focus Node: [ sosa:hasSimpleResult Literal("1", datatype=xsd:integer) ; sosa:observedProperty <file:///github/workspace/something> ; sosa:resultTime Literal("2016-05-04T02:27:02+00:00" = 2016-05-04 02:27:02+00:00, datatype=xsd:dateTime) ]
-  	Result Path: ( [ sh:zeroOrMorePath [ sh:oneOrMorePath <http://recursion.too.deep> ] ] [ sh:alternativePath ( sosa:hasFeatureOfInterest <http://recursion.too.deep> ) ] )
-  	Message: Feature of interest (sosa:hasFeatureOfInterest/sosa:isFeatureOfInterestOf) is required in Collection or Execution(Observation/Actuation/Sampling)
-  
+Violation (sh:MinCountConstraintComponent):
+  Source shape: <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>/sh:property (path (^geojson:features|^sosa:hasMember)+*/(sosa:hasFeatureOfInterest|^sosa:isFeatureOfInterestOf))
+  Focus node: _:N64c5be622a3741dabe1820932b2de199
+  Result path: (_:N9380e5863925445bb5f4d6efee2dd4b5|_:N147d850d5af6468e9336f101b7c34ed9)+*/(sosa:hasFeatureOfInterest|^sosa:isFeatureOfInterestOf)
+  Message: Feature of interest (sosa:hasFeatureOfInterest/sosa:isFeatureOfInterestOf) is required in Collection or Execution(Observation/Actuation/Sampling)
 Focus nodes for _sources/properties/execution/shapes.shacl:
- - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: 1
- - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: _:N0c16bdcbe3624b42af33639c9f13ab85
- - Shape <https://www.ogc.org/rules/sosa/#testResult>: _:N0c16bdcbe3624b42af33639c9f13ab85
- - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
+ - Shape <https://www.ogc.org/rules/sosa/#testResult>: _:N64c5be622a3741dabe1820932b2de199
  - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: _:N0c16bdcbe3624b42af33639c9f13ab85
+ - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: _:N64c5be622a3741dabe1820932b2de199
+ - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: _:N64c5be622a3741dabe1820932b2de199
+ - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
+ - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: 1
 
 === End SHACL ===
 

@@ -1,5 +1,5 @@
 Validation report for ogc.sosa.properties.observation - Observation Properties
-Generated 2026-10-28T05:48:07.517991+00:00
+Generated 2026-11-30T11:28:45.969567+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -18,8 +18,8 @@ ValidationError: 'Sampling' is not valid under any of the given schemas
 
 Failed validating 'oneOf' in schema['allOf'][0]['allOf'][1]['properties']['featureType']:
     {'oneOf': [{'$ref': '#/$defs/observationType'},
-               {'contains': {'$ref': '#/$defs/observationType'},
-                'type': 'array'}],
+               {'type': 'array',
+                'contains': {'$ref': '#/$defs/observationType'}}],
      'x-jsonld-id': '@type'}
 
 On instance['featureType']:
@@ -27,26 +27,20 @@ On instance['featureType']:
 === End JSON Schema ===
 
 === SHACL ===
-Validation result for _sources/properties/observation/shapes.shacl:
-  Validation Report
-  Conforms: True
-  
+Validation result for _sources/properties/observation/shapes.shacl: no results
 Focus nodes for _sources/properties/observation/shapes.shacl:
+ - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: _:N6b7a15dfb6f34db19a39ccb0ea52e070
  - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: *none*
  - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: _:N344c3f4b2b99445f9e690bd49cf772a3
 
-Validation result for _sources/properties/execution/shapes.shacl:
-  Validation Report
-  Conforms: True
-  
+Validation result for _sources/properties/execution/shapes.shacl: no results
 Focus nodes for _sources/properties/execution/shapes.shacl:
- - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: 1
- - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: _:N344c3f4b2b99445f9e690bd49cf772a3
- - Shape <https://www.ogc.org/rules/sosa/#testResult>: _:N344c3f4b2b99445f9e690bd49cf772a3
- - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
+ - Shape <https://www.ogc.org/rules/sosa/#testResult>: _:N6b7a15dfb6f34db19a39ccb0ea52e070
  - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: _:N344c3f4b2b99445f9e690bd49cf772a3
+ - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: _:N6b7a15dfb6f34db19a39ccb0ea52e070
+ - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: _:N6b7a15dfb6f34db19a39ccb0ea52e070
+ - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
+ - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: 1
 
 === End SHACL ===
 

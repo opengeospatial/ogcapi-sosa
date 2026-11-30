@@ -1,5 +1,5 @@
 Validation report for ogc.sosa.properties.observation - Observation Properties
-Generated 2026-10-28T05:48:06.873422+00:00
+Generated 2026-11-30T11:28:45.207652+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -17,7 +17,21 @@ Output Turtle phenomenon-interval-unmapped-fail.ttl created
 ValidationError: {'start': '2016-05-04T02:27:02.0Z', 'end': '2016-05-04T03:33:33.0Z'} is not valid under any of the given schemas
 
 Failed validating 'anyOf' in schema[1]:
-    {'anyOf': [{'required': ['hasBeginning']},
+    {'type': 'object',
+     'properties': {'hasBeginning': {'$ref': '#/$defs/instant',
+                                     'x-jsonld-id': 'http://www.w3.org/2006/time#hasBeginning'},
+                    'hasEnd': {'$ref': '#/$defs/instant',
+                               'x-jsonld-id': 'http://www.w3.org/2006/time#hasEnd'},
+                    'inXSDDateTime': {'$ref': '#/$defs/dateTime',
+                                      'x-jsonld-id': 'http://www.w3.org/2006/time#inXSDDateTime',
+                                      'x-jsonld-type': 'http://www.w3.org/2001/XMLSchema#dateTime'},
+                    'inXSDDateTimeStamp': {'$ref': '#/$defs/dateTimeStamp',
+                                           'x-jsonld-id': 'http://www.w3.org/2006/time#inXSDDateTimeStamp',
+                                           'x-jsonld-type': 'http://www.w3.org/2001/XMLSchema#dateTimeStamp'},
+                    'inXSDDate': {'$ref': '#/$defs/date',
+                                  'x-jsonld-id': 'http://www.w3.org/2006/time#inXSDDate',
+                                  'x-jsonld-type': 'http://www.w3.org/2001/XMLSchema#date'}},
+     'anyOf': [{'required': ['hasBeginning']},
                {'required': ['hasEnd']},
                {'required': ['inXSDDateTime']},
                {'required': ['inXSDDateTimeStamp']},
@@ -25,47 +39,27 @@ Failed validating 'anyOf' in schema[1]:
                {'required': ['inXSDgYear']},
                {'required': ['inXSDgYearMonth']},
                {'required': ['inTimePosition']},
-               {'required': ['id']}],
-     'properties': {'hasBeginning': {'$ref': '#/$defs/instant',
-                                     'x-jsonld-id': 'http://www.w3.org/2006/time#hasBeginning'},
-                    'hasEnd': {'$ref': '#/$defs/instant',
-                               'x-jsonld-id': 'http://www.w3.org/2006/time#hasEnd'},
-                    'inXSDDate': {'$ref': '#/$defs/date',
-                                  'x-jsonld-id': 'http://www.w3.org/2006/time#inXSDDate',
-                                  'x-jsonld-type': 'http://www.w3.org/2001/XMLSchema#date'},
-                    'inXSDDateTime': {'$ref': '#/$defs/dateTime',
-                                      'x-jsonld-id': 'http://www.w3.org/2006/time#inXSDDateTime',
-                                      'x-jsonld-type': 'http://www.w3.org/2001/XMLSchema#dateTime'},
-                    'inXSDDateTimeStamp': {'$ref': '#/$defs/dateTimeStamp',
-                                           'x-jsonld-id': 'http://www.w3.org/2006/time#inXSDDateTimeStamp',
-                                           'x-jsonld-type': 'http://www.w3.org/2001/XMLSchema#dateTimeStamp'}},
-     'type': 'object'}
+               {'required': ['id']}]}
 
 On instance:
-    {'end': '2016-05-04T03:33:33.0Z', 'start': '2016-05-04T02:27:02.0Z'}
+    {'start': '2016-05-04T02:27:02.0Z', 'end': '2016-05-04T03:33:33.0Z'}
 === End JSON Schema ===
 
 === SHACL ===
-Validation result for _sources/properties/observation/shapes.shacl:
-  Validation Report
-  Conforms: True
-  
+Validation result for _sources/properties/observation/shapes.shacl: no results
 Focus nodes for _sources/properties/observation/shapes.shacl:
+ - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: _:Na731d36103794b309c7290b549bec762
  - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyConsistent>: *none*
  - Shape <https://www.ogc.org/rules/sosa/#testResultNotEmptyNode>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testObservedPropertyPresent>: _:N70e3ba18857c4b4b93bebfe8361a39ae
 
-Validation result for _sources/properties/execution/shapes.shacl:
-  Validation Report
-  Conforms: True
-  
+Validation result for _sources/properties/execution/shapes.shacl: no results
 Focus nodes for _sources/properties/execution/shapes.shacl:
- - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: 1
- - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: _:N70e3ba18857c4b4b93bebfe8361a39ae
- - Shape <https://www.ogc.org/rules/sosa/#testResult>: _:N70e3ba18857c4b4b93bebfe8361a39ae
- - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
+ - Shape <https://www.ogc.org/rules/sosa/#testResult>: _:Na731d36103794b309c7290b549bec762
  - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValues>: *none*
- - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: _:N70e3ba18857c4b4b93bebfe8361a39ae
+ - Shape <https://www.ogc.org/rules/sosa/#testFeatureOfInterest>: _:Na731d36103794b309c7290b549bec762
+ - Shape <https://www.ogc.org/rules/sosa/#testRequiredTime>: _:Na731d36103794b309c7290b549bec762
+ - Shape <https://www.ogc.org/rules/sosa/#testCollectionPropertyValuesInterval>: *none*
+ - Shape <https://www.ogc.org/rules/sosa/#testSimpleResultLiteral>: 1
 
 === End SHACL ===
 

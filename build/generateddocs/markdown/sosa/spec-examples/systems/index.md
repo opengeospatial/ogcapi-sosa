@@ -39,7 +39,7 @@ ex:IBS-TH2-56
     rdfs:label "12gth456a-23190"^^ex:serialNumber ;
     geo:hasGeometry [ 
         a geo:Point ;
-        geo:asWKT "POINT (-73.877244 45.511672)"^^geo:WktLiteral ;
+        geo:asWKT "POINT (-73.877244 45.511672)"^^geo:wktLiteral ;
     ] ;
 . 
 ex:serialNumber a rdfs:Datatype ;
@@ -58,7 +58,7 @@ x-bblocks-metadata:
   itemIdentifier: ogc.sosa.spec-examples.systems
   register: https://opengeospatial.github.io/ogcapi-sosa/build/register.json
   version: '1.0'
-  dateOfLastChange: '2026-10-28'
+  dateOfLastChange: '2026-10-20'
 
 ```
 

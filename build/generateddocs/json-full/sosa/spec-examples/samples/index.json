@@ -9,7 +9,7 @@
   "itemClass": "schema",
   "register": "ogc-building-block-register",
   "version": "1.0",
-  "dateOfLastChange": "2026-10-28",
+  "dateOfLastChange": "2026-10-20",
   "sources": [
     {
       "title": "Semantic Sensor Network Ontology",
@@ -147,7 +147,7 @@
             }
           },
           "sizeBytes": 658,
-          "code": "@prefix ex: <https://example.org/data/> .\n@prefix geo: <http://www.opengis.net/ont/geosparql#> .\n@prefix owl: <http://www.w3.org/2002/07/owl#> .\n@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix sf: <http://www.opengis.net/ont/sf#> .\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix sosa: <http://www.w3.org/ns/sosa/> .\n\nex:EarthAtmosphere_StE a sosa:MaterialSample ;\n  sosa:isSampleOf ex:EarthAtmosphere ;\n  sosa:sourceLocation [ \n    a sf:Point ;\n    geo:asWKT \"POINT (4.387611 45.437772)\"^^geo:WktLiteral ;\n  ] ;\n.\nex:EarthAtmosphere a sosa:FeatureOfInterest ;\n  skos:exactMatch <https://www.wikidata.org/wiki/Q3230> ;\n. "
+          "code": "@prefix ex: <https://example.org/data/> .\n@prefix geo: <http://www.opengis.net/ont/geosparql#> .\n@prefix owl: <http://www.w3.org/2002/07/owl#> .\n@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix sf: <http://www.opengis.net/ont/sf#> .\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix sosa: <http://www.w3.org/ns/sosa/> .\n\nex:EarthAtmosphere_StE a sosa:MaterialSample ;\n  sosa:isSampleOf ex:EarthAtmosphere ;\n  sosa:sourceLocation [ \n    a sf:Point ;\n    geo:asWKT \"POINT (4.387611 45.437772)\"^^geo:wktLiteral ;\n  ] ;\n.\nex:EarthAtmosphere a sosa:FeatureOfInterest ;\n  skos:exactMatch <https://www.wikidata.org/wiki/Q3230> ;\n. "
         }
       ],
       "prefixes": {
@@ -320,7 +320,7 @@
     "unit": "http://qudt.org/vocab/unit/",
     "xsd": "http://www.w3.org/2001/XMLSchema#"
   },
-  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ndescription: SOSA specification examples conforming to ogc.sosa.properties.sample\n$ref: https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sample/schema.yaml\nx-bblocks-metadata:\n  itemIdentifier: ogc.sosa.spec-examples.samples\n  register: https://opengeospatial.github.io/ogcapi-sosa/build/register.json\n  version: '1.0'\n  dateOfLastChange: '2026-10-28'\n",
+  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ndescription: SOSA specification examples conforming to ogc.sosa.properties.sample\n$ref: https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/properties/sample/schema.yaml\nx-bblocks-metadata:\n  itemIdentifier: ogc.sosa.spec-examples.samples\n  register: https://opengeospatial.github.io/ogcapi-sosa/build/register.json\n  version: '1.0'\n  dateOfLastChange: '2026-10-20'\n",
   "gitRepository": "https://github.com/opengeospatial/ogcapi-sosa",
   "gitPath": "_sources/spec-examples/samples"
 }

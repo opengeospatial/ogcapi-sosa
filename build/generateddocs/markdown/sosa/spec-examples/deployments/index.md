@@ -43,7 +43,7 @@ ex:TH2-56-2024 a sosa:Deployment ;
 ex:Room31C a sosa:Platform ;
   geo:hasGeometry [ 
     a geo:Point ;
-    geo:asWKT "POINT (-73.877244 45.511672)"^^geo:WktLiteral ;
+    geo:asWKT "POINT (-73.877244 45.511672)"^^geo:wktLiteral ;
   ] ;
 .
 ex:IBS-TH2-56 
@@ -263,7 +263,7 @@ x-bblocks-metadata:
   itemIdentifier: ogc.sosa.spec-examples.deployments
   register: https://opengeospatial.github.io/ogcapi-sosa/build/register.json
   version: '1.0'
-  dateOfLastChange: '2026-10-28'
+  dateOfLastChange: '2026-10-20'
 
 ```
 

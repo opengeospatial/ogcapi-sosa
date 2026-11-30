@@ -4,11 +4,11 @@
     "https://opengeospatial.github.io/ogcapi-sosa/build/annotated/sosa/spec-examples/observation-collections/context.jsonld",
     {
       "ex": "https://example.org/data/",
-      "qk": "http://qudt.org/vocab/quantitykind/",
-      "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "iop": "https://w3id.org/iadopt/ont/"
     }
   ],
-  "id": "ex:ObsColpH",
+  "id": "ex:ObsColMCNSF",
   "featureType": "ObservationCollection",
   "hasFeatureOfInterest": {
     "id": "ex:SC-LaJ2",
@@ -20,11 +20,38 @@
     "featureType": "FeatureOfInterest"
   },
   "observedProperty": {
-    "id": "qk:PH",
-    "featureType": "Property"
+    "id": "ex:Mass-Concentration-Of-Nitrate-In-Surface-Water",
+    "featureType": [
+      "Property",
+      "iop:Variable",
+      "https://data.geoscience.fr/ncl/ObsProp/632"
+    ],
+    "rdfs:comment": "Mass concentration of Nitrate in Surface water, measured in mg/l.",
+    "rdfs:label": "Mass concentration of Nitrate in Surface water",
+    "iop:hasObjectOfInterest": {
+      "featureType": [
+        "iop:Entity",
+        "iop:AsymmetricSystem"
+      ],
+      "iop:hasDenominator": {
+        "id": "https://data.geoscience.fr/ncl/TyFeaTy/3",
+        "featureType": "iop:Entity",
+        "rdfs:label": "Surface water"
+      },
+      "iop:hasNumerator": {
+        "id": "https://data.geoscience.fr/ncl/ObjParSubs/3196",
+        "featureType": "iop:Entity",
+        "rdfs:label": "nitrate"
+      }
+    },
+    "iop:hasProperty": {
+      "id": "https://data.geoscience.fr/ncl/ObsProp/631",
+      "featureType": "iop:Property",
+      "rdfs:label": "Mass concentration"
+    }
   },
   "usedProcedure": {
-    "id": "ex:pH-A56",
+    "id": "ex:Mass-Conc-Nitrate-Surface-Water_A257",
     "featureType": "sosa:ObservingProcedure"
   }
 }

@@ -51,7 +51,7 @@ ex:Bubble873 a sosa:Sample , sosa:MaterialSample ;
 ex:WellDrilling4578 a sosa:Sampling ;
   geo:hasGeometry [ 
     a geo:Point ;
-    geo:asWKT "POINT (9.32 -73.35)"^^geo:WktLiteral ;
+    geo:asWKT "POINT (9.32 -73.35)"^^geo:wktLiteral ;
   ] ;
   sosa:hasResult ex:IceCore12 ;
   sosa:madeBySampler ex:ThermalDrill2 ;
@@ -110,7 +110,7 @@ ex:Bubble873 a sosa:Sample , sosa:MaterialSample ;
 ex:WellDrilling4578 a sosa:Sampling ;
   geo:hasGeometry [ 
     a geo:Point ;
-    geo:asWKT "POINT (9.32 -73.35)"^^geo:WktLiteral ;
+    geo:asWKT "POINT (9.32 -73.35)"^^geo:wktLiteral ;
   ] ;
   sosa:hasResult ex:IceCore12 ;
   sosa:madeBySampler ex:ThermalDrill2 ;
@@ -161,7 +161,7 @@ ex:AirSampling_StE a sosa:Sampling ;
   sosa:hasFeatureOfInterest ex:EarthAtmosphere ;
   sosa:samplingLocation [ 
     a sf:Point ;
-    geo:asWKT "POINT (4.387611 45.437772)"^^geo:WktLiteral ;
+    geo:asWKT "POINT (4.387611 45.437772)"^^geo:wktLiteral ;
   ] ;
 .
 ex:EarthAtmosphere a sosa:FeatureOfInterest ;
@@ -179,7 +179,7 @@ x-bblocks-metadata:
   itemIdentifier: ogc.sosa.spec-examples.samplings
   register: https://opengeospatial.github.io/ogcapi-sosa/build/register.json
   version: '1.0'
-  dateOfLastChange: '2026-10-28'
+  dateOfLastChange: '2026-10-20'
 
 ```
 
